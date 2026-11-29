@@ -4076,26 +4076,6 @@
   "kind": "book"
  },
  {
-  "id": "sb-f583",
-  "title": "سيد قطب - معركة الإسلام والرأس مالية",
-  "author": "سيد قطب",
-  "reader": "",
-  "category": "السياسة والاقتصاد",
-  "description": "قراءة صوتية لكتاب «سيد قطب - معركة الإسلام والرأس مالية»، تأليف سيد قطب.",
-  "coverUrl": "",
-  "chapters": [
-   {
-    "title": "سيد قطب - معركة الإسلام والرأس مالية",
-    "url": "https://archive.org/download/soundbooks01/583-.....mp3",
-    "duration": "4:30:22",
-    "mediaType": "audio",
-    "image": "",
-    "description": ""
-   }
-  ],
-  "kind": "book"
- },
- {
   "id": "sb-f584",
   "title": "صلاح الدين الأيوبي - بطل",
   "author": "",
@@ -4575,4 +4555,4 @@
   ],
   "kind": "book"
  }
-]
+  ]
