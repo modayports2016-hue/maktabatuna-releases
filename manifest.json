@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 134,
- "versionName": "0.11.63-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.63/maktabatuna-0.11.63-test.apk",
- "sha256": "fbef4703c0dec33dd72a869c673a0dd074f0d4993c28dec5a2f820c028bbfe0a",
- "notes": "ما الجديد:\n• زر «عرض الكل» في «أضيف حديثًا» يفتح صفحة «أحدث الكتب» فيها أحدث الأعمال فقط.\n• شريط «الرواة» في الرئيسية يُبنى من الكتالوج.\n• رُفع حد عدد الأعمال في الكتالوج.\n• التصنيفات: أُلغي تصنيف «كتب مسموعة» كحاوية وصارت تصنيفاته تظهر مباشرة.\n• التحديثات صارت تُقرأ من GitHub بدل جوجل درايف.\n• إضافة 58 كتابًا مسموعًا جديدًا تصل من GitHub."
+ "versionCode": 135,
+ "versionName": "0.11.64-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.64/maktabatuna-0.11.64-test.apk",
+ "sha256": "d9fca92bed6fc59122441593566394a24cca77b3599d7b66ac65a759a193cf6b",
+ "notes": "ما الجديد:\n• زر «عرض الكل» في «أضيف حديثًا» يفتح صفحة «أحدث الكتب».\n• شريط «الرواة» يُبنى من الكتالوج.\n• رُفع حد عدد الأعمال.\n• التصنيفات صارت شجرة (رئيسية وفروع) وأُلغي «كتب مسموعة» كحاوية.\n• شاشة «أحدث الكتب»: زر للتبديل بين شبكة وقوائم.\n• رف جديد «من أعمالنا».\n• 58 كتابًا مسموعًا جديدًا تصل من GitHub.\n• التحديثات من GitHub بدل جوجل درايف."
 }
