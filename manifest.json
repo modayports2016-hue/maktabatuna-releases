@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 137,
- "versionName": "0.11.66-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.66/maktabatuna-0.11.66-test.apk",
- "sha256": "aea6cda0bf43c3de83055a5bc2f8a951bdf6719700981535189a43212a28f9d3",
- "notes": "ما الجديد:\n• إضافة 15 كتابًا مسموعًا جديدًا من أرشيف «الكتب المسموعة».\n• رف «من أعمالنا» صار أعلى الصفحة الرئيسية، فوق «جديد الإضافات».\n• أزرار المشغّل بأيقونات جديدة متناسقة، تناسب الفاتح والداكن."
+ "versionCode": 138,
+ "versionName": "0.11.67-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.67/maktabatuna-0.11.67-test.apk",
+ "sha256": "77feb475b8fb906cd50dac399ffb86e7d1df2dc746d335993546b3706713c553",
+ "notes": "ما الجديد:\n• إضافة 84 كتابًا مسموعًا جديدًا من أرشيف «الكتب المسموعة».\n• رف «من أعمالنا» في أعلى الصفحة الرئيسية، والإطار حول الأغلفة فقط بألوان الطيف السبعة.\n• أزرار المشغّل بأيقونات جديدة متناسقة، والقفز 10 ثوان، مع السرعة ومؤقت النوم.\n• للمشرف: زر حذف/إخفاء المادة في نافذة التعديل."
 }
