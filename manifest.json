@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 141,
- "versionName": "0.11.70-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.70/maktabatuna-0.11.70-test.apk",
- "sha256": "69fd264ddef81845a20dfca29f3a87b1418439561060ab8cb322f81d31b242d3",
- "notes": "في بطاقة الكتاب صار كل جزء من التصنيف قابلا للضغط. وزر «حذف المادة نهائيًا» مع تأكيد."
+ "versionCode": 142,
+ "versionName": "0.11.71-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.71/maktabatuna-0.11.71-test.apk",
+ "sha256": "f519599708306fe94767d5164ac3dafdb77a48a2a247b7b9d2bc43b381fcf5d4",
+ "notes": "إصلاح: الضغط على أجزاء التصنيف في بطاقة الكتاب ينقلك إلى القسم."
 }
