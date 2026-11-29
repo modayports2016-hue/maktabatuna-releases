@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 136,
- "versionName": "0.11.65-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.65/maktabatuna-0.11.65-test.apk",
- "sha256": "c79e4b0e16f8d269fc2b787343f83f863818e89b0ccabb20316522d45b1ecf74",
- "notes": "ما الجديد:\n• صفحة كتاب جديدة لكتاب «صفة الصفوة» فقط (تجربة).\n• رف «من أعمالنا» في الرئيسية بإطار متغير الألوان.\n• بطاقة «من أعمالنا» بتوهج نيون في التصنيفات.\n• قسم «العرض» (شبكة / قوائم) في قائمة التصنيف يسري على «أحدث الكتب».\n• ضبط المسافة بين العنوان والمؤلف في الشبكة.\n• المشغّل المصغّر بتصميم نيون وأزرار جديدة."
+ "versionCode": 137,
+ "versionName": "0.11.66-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.66/maktabatuna-0.11.66-test.apk",
+ "sha256": "aea6cda0bf43c3de83055a5bc2f8a951bdf6719700981535189a43212a28f9d3",
+ "notes": "ما الجديد:\n• إضافة 15 كتابًا مسموعًا جديدًا من أرشيف «الكتب المسموعة».\n• رف «من أعمالنا» صار أعلى الصفحة الرئيسية، فوق «جديد الإضافات».\n• أزرار المشغّل بأيقونات جديدة متناسقة، تناسب الفاتح والداكن."
 }
