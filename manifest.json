@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 140,
- "versionName": "0.11.69-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.69/maktabatuna-0.11.69-test.apk",
- "sha256": "c2588d5e2d35a20a6ee8564a4406468eaa925ffb35a857f09eb0f44eb71b58d1",
- "notes": "ما الجديد:\n• رف «من أعمالنا» صار يضم أعمالنا فقط (11 عملا)، وخرجت منه كتب الأرشيف ودروس الشيخ عصام (تبقى كلها في المكتبة)."
+ "versionCode": 141,
+ "versionName": "0.11.70-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.70/maktabatuna-0.11.70-test.apk",
+ "sha256": "69fd264ddef81845a20dfca29f3a87b1418439561060ab8cb322f81d31b242d3",
+ "notes": "في بطاقة الكتاب صار كل جزء من التصنيف قابلا للضغط. وزر «حذف المادة نهائيًا» مع تأكيد."
 }
