@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 142,
- "versionName": "0.11.71-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.71/maktabatuna-0.11.71-test.apk",
- "sha256": "f519599708306fe94767d5164ac3dafdb77a48a2a247b7b9d2bc43b381fcf5d4",
- "notes": "إصلاح: الضغط على أجزاء التصنيف في بطاقة الكتاب ينقلك إلى القسم."
+ "versionCode": 143,
+ "versionName": "0.11.72-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.72/maktabatuna-0.11.72-test.apk",
+ "sha256": "411cff28fce7c8ccee5ce1d1ff27a366b5d210338c1ea50e2a1bf984f7ad905c",
+ "notes": "إضافة كتاب «عصر سلاطين المماليك» كاملا في 19 مقطعا."
 }
