@@ -4556,7 +4556,7 @@
   "kind": "book"
  },
  {
-  "id": "qasim-asr-salatin-mamalik",
+  "id": "qasim-asr-salatin-mamalik-19",
   "title": "عصر سلاطين المماليك: التاريخ السياسي والاجتماعي",
   "author": "قاسم عبده قاسم",
   "reader": "",
@@ -4717,7 +4717,6 @@
     "description": ""
    }
   ],
-  "kind": "book",
-  "override": true
+  "kind": "book"
  }
 ]
