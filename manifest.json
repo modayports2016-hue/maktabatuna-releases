@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 142,
- "versionName": "0.11.71-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.71/maktabatuna-0.11.71-test.apk",
- "sha256": "f519599708306fe94767d5164ac3dafdb77a48a2a247b7b9d2bc43b381fcf5d4",
- "notes": "إصلاح: الضغط على أجزاء التصنيف في بطاقة الكتاب ينقلك إلى القسم."
+ "versionCode": 144,
+ "versionName": "0.11.73-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.73/maktabatuna-0.11.73-test.apk",
+ "sha256": "12d44e4082589489a07b654fbc476648f023f39f17ba00ba84f57d4b083e9c29",
+ "notes": "«من أعمالنا» يضم الأعمال المعلّمة تلقائيا، وتحديث المكتبة تلقائيا كل بضع دقائق."
 }
