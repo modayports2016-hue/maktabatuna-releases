@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 144,
- "versionName": "0.11.73-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.73/maktabatuna-0.11.73-test.apk",
- "sha256": "12d44e4082589489a07b654fbc476648f023f39f17ba00ba84f57d4b083e9c29",
- "notes": "«من أعمالنا» يضم الأعمال المعلّمة تلقائيا، وتحديث المكتبة تلقائيا كل بضع دقائق."
+ "versionCode": 145,
+ "versionName": "0.11.74-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.74/maktabatuna-0.11.74-test.apk",
+ "sha256": "bc77fbd533a8abfd5f0616b8971fc096beab0b716028150a46c52a8230560df6",
+ "notes": "إصلاح شريط التقديم في المشغّل: سحب للتقديم والتأخير."
 }
