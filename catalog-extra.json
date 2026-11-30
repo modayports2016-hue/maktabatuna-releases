@@ -4717,7 +4717,8 @@
     "description": ""
    }
   ],
-  "kind": "book"
+  "kind": "book",
+  "ours": true
  },
  {
   "id": "qasim-nile-mujtama-misri-9",
@@ -4801,6 +4802,7 @@
     "description": ""
    }
   ],
-  "kind": "book"
+  "kind": "book",
+  "ours": true
  }
 ]
