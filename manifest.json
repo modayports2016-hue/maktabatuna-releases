@@ -1,8 +1,8 @@
 {
- "app": "com.mahmoud.library",
- "versionCode": 145,
- "versionName": "0.11.74-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.74/maktabatuna-0.11.74-test.apk",
- "sha256": "bc77fbd533a8abfd5f0616b8971fc096beab0b716028150a46c52a8230560df6",
- "notes": "إصلاح شريط التقديم في المشغّل: سحب للتقديم والتأخير."
+  "app": "com.mahmoud.library",
+  "versionCode": 147,
+  "versionName": "0.11.76-test",
+  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.76/maktabatuna-0.11.76-test.apk",
+  "sha256": "307c91df62d6fc61751c54f8254a822432a1ace8a7c2c918e8047e07b24b60cf",
+  "notes": "إضافة إعلان الجبرتي، وتحسين زر القائمة وعنوان من أعمالنا والتمرير وسرعات التشغيل."
 }
