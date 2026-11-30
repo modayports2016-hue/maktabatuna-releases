@@ -1,8 +1,8 @@
 {
   "app": "com.mahmoud.library",
-  "versionCode": 148,
-  "versionName": "0.11.77-test",
-  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.77/maktabatuna-0.11.77-test.apk",
-  "sha256": "ea5ac4e6130ead3d5de92c2361cb00273b324de7fb36e4b00abef5284f3b104d",
-  "notes": "تصميم المشغّل المعتمد: غلاف أصغر، وصف الكتاب قابل للفتح فوق المشغّل، خيارات في صف واحد، العينة مكان المفضلة، تنزيل وإزالة لكل جزء، والسحب يسار للتالي ويمين للسابق. إزالة التنزيل تبقي الملف في مجلد التنزيلات."
+  "versionCode": 149,
+  "versionName": "0.11.78-test",
+  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.78/maktabatuna-0.11.78-test.apk",
+  "sha256": "31b687234bd979d06ce9c447c9f00dcc3b1409fc19cf43e76b52d2614365d0d9",
+  "notes": "ما الجديد في 0.11.78: المشغّل: وصف الكتاب في صندوق ثابت يُمرَّر داخله دون أن تتحرك الصفحة؛ قائمة الأجزاء في صندوق ثابت يُمرَّر داخله مع تنزيل وإزالة لكل جزء؛ أيقونات جانبية بلا إطار وزر المفضلة ضمنها بدل قلب الغلاف؛ إزالة شريحة تلميح السحب والإبقاء على أسهم السحب بجانب الغلاف."
 }
