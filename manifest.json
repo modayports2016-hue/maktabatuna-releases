@@ -1,8 +1,8 @@
 {
   "app": "com.mahmoud.library",
-  "versionCode": 147,
-  "versionName": "0.11.76-test",
-  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.76/maktabatuna-0.11.76-test.apk",
-  "sha256": "307c91df62d6fc61751c54f8254a822432a1ace8a7c2c918e8047e07b24b60cf",
-  "notes": "إضافة إعلان الجبرتي، وتحسين زر القائمة وعنوان من أعمالنا والتمرير وسرعات التشغيل."
+  "versionCode": 148,
+  "versionName": "0.11.77-test",
+  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.77/maktabatuna-0.11.77-test.apk",
+  "sha256": "ea5ac4e6130ead3d5de92c2361cb00273b324de7fb36e4b00abef5284f3b104d",
+  "notes": "تصميم المشغّل المعتمد: غلاف أصغر، وصف الكتاب قابل للفتح فوق المشغّل، خيارات في صف واحد، العينة مكان المفضلة، تنزيل وإزالة لكل جزء، والسحب يسار للتالي ويمين للسابق. إزالة التنزيل تبقي الملف في مجلد التنزيلات."
 }
