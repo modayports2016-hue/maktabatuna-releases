@@ -1,8 +1,8 @@
 {
   "app": "com.mahmoud.library",
-  "versionCode": 152,
-  "versionName": "0.11.81-test",
-  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.81/maktabatuna-0.11.81-test.apk",
-  "sha256": "66ca1e6458b70db57649ac48e399e6b035bac66dec21516d7dbe98460942a964",
-  "notes": "ما الجديد في 0.11.81: الشاشة الرئيسية أثبت ولا تقفز الأقسام أثناء التحميل؛ قائمة الأجزاء في صفحة التشغيل فيها سهم واضح للطي والفتح؛ أغلفة الكتب موحّدة الحجم في القوائم والشبكة، مع غلاف جاهز للكتب بلا صورة؛ «فقه الراوي» كاملًا في 17 جزءًا."
+  "versionCode": 153,
+  "versionName": "0.11.82-test",
+  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.82/maktabatuna-0.11.82-test.apk",
+  "sha256": "ae7c8a252059235fc71f7d0b8fd4d6a9b0507f1f0b832a5e9cf1e88cce0caf8f",
+  "notes": "ما الجديد في 0.11.82: أسماء المؤلفين والقراء في الرئيسية في سطرين كحد أقصى وهامش أصغر فوق «من أعمالنا»؛ أزرار صفحة التشغيل بلا خلفيات بيضاء؛ إخفاء روابط الأرشيف وسطر «المصدر» من الوصف المعروض؛ تلميح السحب بين الأجزاء أوضح."
 }
