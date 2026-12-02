@@ -1,8 +1,8 @@
 {
   "app": "com.mahmoud.library",
-  "versionCode": 153,
-  "versionName": "0.11.82-test",
-  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.82/maktabatuna-0.11.82-test.apk",
-  "sha256": "ae7c8a252059235fc71f7d0b8fd4d6a9b0507f1f0b832a5e9cf1e88cce0caf8f",
-  "notes": "ما الجديد في 0.11.82: أسماء المؤلفين والقراء في الرئيسية في سطرين كحد أقصى وهامش أصغر فوق «من أعمالنا»؛ أزرار صفحة التشغيل بلا خلفيات بيضاء؛ إخفاء روابط الأرشيف وسطر «المصدر» من الوصف المعروض؛ تلميح السحب بين الأجزاء أوضح."
+  "versionCode": 154,
+  "versionName": "0.11.83-test",
+  "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.83/maktabatuna-0.11.83-test.apk",
+  "sha256": "46432e10ec71cac3240ff37929d62bab7d1ea062c63e846bacac1240977dec5e",
+  "notes": "ما الجديد في 0.11.83: إصلاح ظهور قسم «من أعمالنا» دائمًا حتى لو فتحت التطبيق قبل اكتمال تحميل المكتبة؛ أسماء المؤلفين والقراء في الرئيسية في سطرين كحد أقصى وهامش أصغر فوق «من أعمالنا»؛ أزرار صفحة التشغيل بلا خلفيات بيضاء؛ إخفاء روابط الأرشيف وسطر «المصدر» من الوصف المعروض؛ تلميح السحب بين الأجزاء أوضح."
 }
