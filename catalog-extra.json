@@ -66,7 +66,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «الرد على الرافضة محمد بن عبد الوهاب»، تأليف محمد بن عبد الوهاب.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f006.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الرد على الرافضة محمد بن عبد الوهاب",
@@ -146,7 +146,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أشراط الساعة واليوم الآخر",
   "description": "قراءة صوتية لكتاب «علامات يوم القيامة لابن كثير»، تأليف ابن كثير.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f010.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "علامات يوم القيامة لابن كثير",
@@ -246,7 +246,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «تهذيب شرح السنة للبربهاري»، تأليف البربهاري.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f015.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تهذيب شرح السنة للبربهاري",
@@ -2286,7 +2286,7 @@
   "reader": "",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لكتاب «حصن المسلم».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f001.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "حصن المسلم",
@@ -2306,7 +2306,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «الأصول الثلاثة لمحمد بن عبد الوهاب»، تأليف محمد بن عبد الوهاب.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f003.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الأصول الثلاثة لمحمد بن عبد الوهاب",
@@ -2326,7 +2326,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «الفقه الميسر في العبادات والمعاملات لأحمد عاشور»، تأليف أحمد عاشور.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f024.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 4",
@@ -2370,7 +2370,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «السيرة النبوية والمعجزات، خلاصة تاريخ ابن كثير»، تأليف ابن كثير.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f038.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 5",
@@ -2422,7 +2422,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › الإعجاز العلمي",
   "description": "قراءة صوتية لكتاب «سلسلة الإعجاز العلمي في القرآن والسنة لزغلول النجار»، تأليف زغلول النجار.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f063.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 2",
@@ -2450,7 +2450,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين للنووي»، تأليف النووي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f103.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 2",
@@ -2478,7 +2478,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «بدائع الفوائد لابن قيم الجوزية»، تأليف ابن قيم الجوزية.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f112.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "بدائع الفوائد لابن قيم الجوزية",
@@ -2498,7 +2498,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › فقه اللغة",
   "description": "قراءة صوتية لكتاب «نيل الأرب في مثلثات العرب للخليلي»، تأليف الخليلي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f188.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نيل الأرب في مثلثات العرب للخليلي",
@@ -2518,7 +2518,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «تلبيس إبليس لابن الجوزي»، تأليف ابن الجوزي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f228.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 6",
@@ -2578,7 +2578,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «صيد الخاطر لابن الجوزي»، تأليف ابن الجوزي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f238.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 4",
@@ -2622,7 +2622,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «دلائل الرسوخ في الرد على المنفوخ لعبداللطيف آل الشيخ»، تأليف عبداللطيف آل الشيخ.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f242.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "دلائل الرسوخ في الرد على المنفوخ لعبداللطيف آل الشيخ",
@@ -2642,7 +2642,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › تطوير الذات",
   "description": "قراءة صوتية لكتاب «إدارة الوقت لخالد الجريسي»، تأليف خالد الجريسي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f244.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "إدارة الوقت لخالد الجريسي",
@@ -2662,7 +2662,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «دكانة الكتب: رحلة إلى جزر التراث».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f246.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 5",
@@ -2714,7 +2714,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه المرأة",
   "description": "قراءة صوتية لكتاب «جلباب المرأة المسلمة للشيخ الألباني»، تأليف الألباني.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f028.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1 من 2",
@@ -2742,7 +2742,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه المرأة",
   "description": "قراءة صوتية لكتاب «كتاب التبرج لنعمت صدقي»، تأليف نعمت صدقي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-f030.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب التبرج لنعمت صدقي",
@@ -2762,7 +2762,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لكتاب «معلقة عنترة».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f515.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "معلقة عنترة",
@@ -2782,7 +2782,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › الإعجاز العلمي",
   "description": "قراءة صوتية لكتاب «معنى البرزخ فى المحيطات».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f516.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "معنى البرزخ فى المحيطات",
@@ -2802,7 +2802,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «مفاتيح الغيب أو التفسير الكبير للرازي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f517.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مفاتيح الغيب أو التفسير الكبير للرازي",
@@ -2822,7 +2822,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «موجز في تأريخ دويلات المشرق الإسلامي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f519.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "موجز في تأريخ دويلات المشرق الإسلامي",
@@ -2842,7 +2842,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «نزار اباظه - المقادسة واثارهم العلمية بدمشق».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f520.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نزار اباظه - المقادسة واثارهم العلمية بدمشق",
@@ -2862,7 +2862,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «نونية ابن القيم».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f521.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نونية ابن القيم",
@@ -2882,7 +2882,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «هكذا فعل حاخامات اليهود باليهود والعالم».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f522.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "هكذا فعل حاخامات اليهود باليهود والعالم",
@@ -2902,7 +2902,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «وفيات الأعيان، وأنباء أبناء الزمان. - ابن خلكان».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f523.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "وفيات الأعيان، وأنباء أبناء الزمان. - ابن خلكان",
@@ -2922,7 +2922,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الأسماء والصفات",
   "description": "قراءة صوتية لكتاب «ويسألونك عن الروح - فخر الدين الرازي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f524.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ويسألونك عن الروح - فخر الدين الرازي",
@@ -2942,7 +2942,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «يوسف السباعى - نفحة من الايمان»، تأليف يوسف السباعي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f525.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "يوسف السباعى - نفحة من الايمان",
@@ -2962,7 +2962,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «ابو الفتح الموصلى - أسماء من يعرف بكنيته من أصحاب الرسول».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f526.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ابو الفتح الموصلى - أسماء من يعرف بكنيته من أصحاب الرسول",
@@ -2982,7 +2982,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي",
   "description": "قراءة صوتية لكتاب «احمد الشافعى - متن الزبد».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f527.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "احمد الشافعى - متن الزبد",
@@ -3002,7 +3002,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › تطوير الذات",
   "description": "قراءة صوتية لكتاب «آداب الهاتف».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f528.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "آداب الهاتف",
@@ -3022,7 +3022,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «ادب الكاتب - ابن قتيبة».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f529.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ادب الكاتب - ابن قتيبة",
@@ -3042,7 +3042,7 @@
   "reader": "",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لكتاب «اربعون حديثا فى فضل ايه الكرسي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f530.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "اربعون حديثا فى فضل ايه الكرسي",
@@ -3062,7 +3062,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «إرشاد طالب الهدى لما يباعد عن الردى».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f531.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "إرشاد طالب الهدى لما يباعد عن الردى",
@@ -3082,7 +3082,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «أُسد الغابة في معرفة الصحابة - تأملات في الكتاب».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f532.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "أُسد الغابة في معرفة الصحابة - تأملات في الكتاب",
@@ -3102,7 +3102,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «اسماء خيل العرب وفرسانها».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f533.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "اسماء خيل العرب وفرسانها",
@@ -3122,7 +3122,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › الإعجاز العلمي",
   "description": "قراءة صوتية لكتاب «إعجاز القرآن - الباقلاني».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f534.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "إعجاز القرآن - الباقلاني",
@@ -3142,7 +3142,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › الإعجاز العلمي",
   "description": "قراءة صوتية لكتاب «إعجاز القرآن الكريم - الخطاب».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f535.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "إعجاز القرآن الكريم - الخطاب",
@@ -3162,7 +3162,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «إغاثة اللهفان - ابن القيم - تأملات في الكتاب».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f536.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "إغاثة اللهفان - ابن القيم - تأملات في الكتاب",
@@ -3182,7 +3182,7 @@
   "reader": "",
   "category": "الحديث النبوي › شروح الأربعين",
   "description": "قراءة صوتية لكتاب «الأربعين النووية في الأحاديث الصحيحة النبوية».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f537.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الأربعين النووية في الأحاديث الصحيحة النبوية",
@@ -3202,7 +3202,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لكتاب «الألمعيات - ديوان شعر - زاهر الألمعي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f538.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الألمعيات - ديوان شعر - زاهر الألمعي",
@@ -3222,7 +3222,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «الإمام الشافعي - الفقيه والأديب».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f539.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الإمام الشافعي - الفقيه والأديب",
@@ -3242,7 +3242,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «الامثال المولدة».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f540.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الامثال المولدة",
@@ -3262,7 +3262,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «الآيات المحرفة عند الرافضة تحقيق محمد مال الله».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f541.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الآيات المحرفة عند الرافضة تحقيق محمد مال الله",
@@ -3282,7 +3282,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «البخلاء - عمرو الجاحظ».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f542.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "البخلاء - عمرو الجاحظ",
@@ -3302,7 +3302,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «البيان والتبيين».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f543.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "البيان والتبيين",
@@ -3322,7 +3322,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «التبر المسبوك في تواريخ الملوك - اسمعيل بن علي - كتاب صو».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f544.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "التبر المسبوك في تواريخ الملوك - اسمعيل بن علي - كتاب صو",
@@ -3342,7 +3342,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «الترمذى - الأمثال من الكتاب والسنة».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f545.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الترمذى - الأمثال من الكتاب والسنة",
@@ -3362,7 +3362,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «الجامع لأحكام القرآن - القرطبي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f548.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجامع لأحكام القرآن - القرطبي",
@@ -3382,7 +3382,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «الدروس المهمة لعامة الأمة».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f549.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الدروس المهمة لعامة الأمة",
@@ -3402,7 +3402,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «الدمعة الحمراء - محمد السديري»، تأليف محمد السديري.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f550.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الدمعة الحمراء - محمد السديري",
@@ -3422,7 +3422,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «الدولة الأموية - أحمد شلبي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f551.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الدولة الأموية - أحمد شلبي",
@@ -3442,7 +3442,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لكتاب «الشاطبى - عقيلة اتراب القصائد».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f554.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الشاطبى - عقيلة اتراب القصائد",
@@ -3462,7 +3462,7 @@
   "reader": "",
   "category": "التربية والزواج وعلم النفس",
   "description": "قراءة صوتية لكتاب «الطفولة والطفل المثالى».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f555.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الطفولة والطفل المثالى",
@@ -3482,7 +3482,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «العدوَى بين الطب وحديث المصطفى».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f556.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العدوَى بين الطب وحديث المصطفى",
@@ -3502,7 +3502,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «العصا- الأمير أسامة بن منقذ».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f557.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العصا- الأمير أسامة بن منقذ",
@@ -3522,7 +3522,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «العمل الصالح - السلسلة - هدى الإسلام».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f558.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العمل الصالح - السلسلة - هدى الإسلام",
@@ -3542,7 +3542,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «العهدة العمرية».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f559.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العهدة العمرية",
@@ -3562,7 +3562,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › تطوير الذات",
   "description": "قراءة صوتية لكتاب «الغذاء الكامل- أساس الصحة- سلسلة اقرأ».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f560.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الغذاء الكامل- أساس الصحة- سلسلة اقرأ",
@@ -3582,7 +3582,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «الغريب النادر من كتب التراث الإسلامي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f561.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الغريب النادر من كتب التراث الإسلامي",
@@ -3602,7 +3602,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «الفارس المقدام - م. الأشقر - ووصفي آل وصفي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f562.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الفارس المقدام - م. الأشقر - ووصفي آل وصفي",
@@ -3622,7 +3622,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية",
   "description": "قراءة صوتية لكتاب «المودودى - مبادىء الاسلام»، تأليف المودودي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f564.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المودودى - مبادىء الاسلام",
@@ -3642,7 +3642,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لكتاب «الوحشيات - ابو تمام».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f566.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الوحشيات - ابو تمام",
@@ -3662,7 +3662,7 @@
   "reader": "",
   "category": "الروايات والقصص",
   "description": "قراءة صوتية لكتاب «اليد السفلى - قصة تأليف - محمد عبده يماني».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f567.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "اليد السفلى - قصة تأليف - محمد عبده يماني",
@@ -3682,7 +3682,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «تاريخ الامم والملوك - الطبري».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f570.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تاريخ الامم والملوك - الطبري",
@@ -3702,7 +3702,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «تأريخ اليونان والرومان».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f571.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تأريخ اليونان والرومان",
@@ -3722,7 +3722,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «تأويل مشكل القرآن - تأملات - عبد الله ابن قتيبة - كتاب صو».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f572.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تأويل مشكل القرآن - تأملات - عبد الله ابن قتيبة - كتاب صو",
@@ -3742,7 +3742,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «تحفة بن هشام المسماة في السيرة النبوية».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f573.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تحفة بن هشام المسماة في السيرة النبوية",
@@ -3762,7 +3762,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي",
   "description": "قراءة صوتية لكتاب «تعريف بكتاب المدونة الكبرى في الفقه المالكي».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f574.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تعريف بكتاب المدونة الكبرى في الفقه المالكي",
@@ -3782,7 +3782,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «تنزيل الارشاد الى صحيح الاعتقاد».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f575.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تنزيل الارشاد الى صحيح الاعتقاد",
@@ -3802,7 +3802,7 @@
   "reader": "",
   "category": "التربية والزواج وعلم النفس",
   "description": "قراءة صوتية لكتاب «ثقافة طبية - جون هيبر».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f576.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ثقافة طبية - جون هيبر",
@@ -3822,7 +3822,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «ثلاث رسائل في العقيدة- محمد بن عبد الوهاب».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f577.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ثلاث رسائل في العقيدة- محمد بن عبد الوهاب",
@@ -3842,7 +3842,7 @@
   "reader": "",
   "category": "الروايات والقصص",
   "description": "قراءة صوتية لكتاب «جحا».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f578.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "جحا",
@@ -3862,7 +3862,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › فقه اللغة",
   "description": "قراءة صوتية لكتاب «دراسة في أصول اللغة العربية».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f580.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "دراسة في أصول اللغة العربية",
@@ -3882,7 +3882,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لكتاب «ديوان الشافعي - نسخة المجمع الثقافى».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f581.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ديوان الشافعي - نسخة المجمع الثقافى",
@@ -3902,7 +3902,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لكتاب «ديوان طرفة بن العبد - تحقيق كريم البستانى».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f582.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ديوان طرفة بن العبد - تحقيق كريم البستانى",
@@ -3922,7 +3922,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «صلاح الدين الأيوبي - بطل».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f584.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "صلاح الدين الأيوبي - بطل",
@@ -3942,7 +3942,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «عبد الرحمن بن عبد الخالق - فضائح الصوفية»، تأليف عبد الرحمن بن عبد الخالق.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f587.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "عبد الرحمن بن عبد الخالق - فضائح الصوفية",
@@ -3962,7 +3962,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › فقه اللغة",
   "description": "قراءة صوتية لكتاب «عبد الرزاق الصاعدى - موت الالفاظ فى العربية»، تأليف عبد الرزاق الصاعدي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f588.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "عبد الرزاق الصاعدى - موت الالفاظ فى العربية",
@@ -3982,7 +3982,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «على الشوربجى - الوقف»، تأليف علي الشوربجي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f589.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "على الشوربجى - الوقف",
@@ -4002,7 +4002,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «محمد ابراهيم سليم - مظلة التأمين الاسلامى»، تأليف محمد إبراهيم سليم.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f590.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد ابراهيم سليم - مظلة التأمين الاسلامى",
@@ -4022,7 +4022,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «محمد ابو زهرة - محاضرات فى النصرانية»، تأليف محمد أبو زهرة.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f591.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد ابو زهرة - محاضرات فى النصرانية",
@@ -4042,7 +4042,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «محمد العتيبى - الحرب النفسية»، تأليف محمد العتيبي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f592.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد العتيبى - الحرب النفسية",
@@ -4062,7 +4062,7 @@
   "reader": "",
   "category": "التربية والزواج وعلم النفس",
   "description": "قراءة صوتية لكتاب «محمد عبد العزيز- مجدي السيد - معجزات الشفاء بماء زمزم».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f594.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد عبد العزيز- مجدي السيد - معجزات الشفاء بماء زمزم",
@@ -4082,7 +4082,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «محمد عمارة - إحياء الخلافة الإسلامية - حقيقة أم خيال؟»، تأليف محمد عمارة.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f599.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد عمارة - إحياء الخلافة الإسلامية - حقيقة أم خيال؟",
@@ -4102,7 +4102,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «محمد عمارة - الفتنة الطائفية متى وكيف ولماذا؟»، تأليف محمد عمارة.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f600.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد عمارة - الفتنة الطائفية متى وكيف ولماذا؟",
@@ -4122,7 +4122,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «محمد عمارة - صيحة نذير من فتنة التكفير»، تأليف محمد عمارة.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f601.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد عمارة - صيحة نذير من فتنة التكفير",
@@ -4142,7 +4142,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «محمد عمارة - علمانية المدفع و الانجيل»، تأليف محمد عمارة.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f602.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد عمارة - علمانية المدفع و الانجيل",
@@ -4162,7 +4162,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «محمد عمارة - الخطاب الدينى بين التجديد الاسلامى والتهديد الامريكى»، تأليف محمد عمارة.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f603.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد عمارة - الخطاب الدينى بين التجديد الاسلامى والتهديد الامريكى",
@@ -4182,7 +4182,7 @@
   "reader": "",
   "category": "السياسة والاقتصاد",
   "description": "قراءة صوتية لكتاب «مراحل حاسمة في تطوير نظم واستراتيجيات الإعاقة والتأهيل في المملكة العربية السعودية».",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f605.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مراحل حاسمة في تطوير نظم واستراتيجيات الإعاقة والتأهيل في المملكة العربية السعودية",
@@ -4202,7 +4202,7 @@
   "reader": "",
   "category": "الروايات والقصص",
   "description": "قراءة صوتية لكتاب «مصطفى لطفى المنفلوطى - العبرات»، تأليف مصطفى لطفي المنفلوطي.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f606.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مصطفى لطفى المنفلوطى - العبرات",
@@ -4222,7 +4222,7 @@
   "reader": "",
   "category": "الفلسفة والفكر",
   "description": "قراءة صوتية لكتاب «مصطفى محمود - لغز الموت»، تأليف مصطفى محمود.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f607.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مصطفى محمود - لغز الموت",
@@ -4242,7 +4242,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الأدب",
   "description": "قراءة صوتية لكتاب «النساء لابن قتيبة»، تأليف ابن قتيبة.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f565.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "النساء لابن قتيبة",
@@ -4262,7 +4262,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «نساء النبي لبنت الشاطئ»، تأليف بنت الشاطئ.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f569.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نساء النبي لبنت الشاطئ",
@@ -4282,7 +4282,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «محمد علي القطب: جويرية»، تأليف محمد علي القطب.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f595.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد علي القطب: جويرية",
@@ -4302,7 +4302,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «محمد علي القطب: حفصة»، تأليف محمد علي القطب.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f596.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد علي القطب: حفصة",
@@ -4322,7 +4322,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «محمد علي القطب: خديجة»، تأليف محمد علي القطب.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f597.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد علي القطب: خديجة",
@@ -4342,7 +4342,7 @@
   "reader": "",
   "category": "التراجم والسير والمذكرات",
   "description": "قراءة صوتية لكتاب «محمد علي القطب: رابعة»، تأليف محمد علي القطب.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-sb-f598.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "محمد علي القطب: رابعة",
@@ -4362,7 +4362,7 @@
   "reader": "",
   "category": "التاريخ › دولة المماليك",
   "description": "عصر سلاطين المماليك: التاريخ السياسي والاجتماعي\nللدكتور قاسم عبده قاسم\n\nكتاب يتتبع دولة المماليك في مصر والشام، من الظروف التي مهدت لقيامها وشجر الدر وقطز ومعركة عين جالوت، ثم عهد بيبرس وقلاوون وأسرته، وصولا إلى دولة المماليك الجراكسة. ثم ينتقل إلى التاريخ الاجتماعي: من هم المماليك، وصورة القاهرة في عيون الرحالة، والأسواق والحرف والحياة اليومية، والأقليات الدينية، والأعياد والاحتفالات، والمجاعات والأوبئة وأثرها على المجتمع.\n\nالكتاب متاح هنا في ١٩ مقطعا صوتيا متتابعا، مدة كل مقطع نحو ٤٠ إلى ٦٠ دقيقة. ابدأ بالمقطع الأول وتابع المقاطع حسب ترتيبها في القناة.\n\nتنويه: القراءة الصوتية مولّدة بالذكاء الاصطناعي.\n\nولا تنسونا من صالح الدعاء.",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-qasim-asr-salatin-mamalik-19.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقطع 1: المقدمة والفصل الأول حتى شجر الدر",
@@ -4761,7 +4761,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «sahih muslim صحيح مسلم كامل». المصدر: https://archive.org/details/saheh-muslim-mp3",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-saheh-muslim-mp3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001 كتاب الإيمان",
@@ -5097,7 +5097,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتاوى مهمة تتعلق بالصلاة للشيخ عبد العزيز بن باز». المصدر: https://archive.org/details/way2sona_20160321_1703",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160321-1703.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -5133,7 +5133,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «الزهد لهناد 15». المصدر: https://archive.org/details/15_20201222_20201222_1326",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-15-20201222-20201222-1326.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -5241,7 +5241,7 @@
   "reader": "أحمد عزت",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتاوى المسح على الخفين –حكم الغناء - الشيخ عبدالعزيز بن عبدالله بن باز». المصدر: https://archive.org/details/Book-audio_Fatawa-mas7-khofayn-ghina_ibn-Baz",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-book-audio-fatawa-mas7-khofayn-ghina-ibn-baz.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى المسح على الخفين –حكم الغناء_1",
@@ -5265,7 +5265,7 @@
   "reader": "سليمان الشويهي",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «زاد المستقنع». المصدر: https://archive.org/details/Zad_al-Mustakni3",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-zad-al-mustakni3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قراءة زاد المستقنع - من أول الكتاب",
@@ -5325,7 +5325,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «قناديل الصلاة فريد الأنصاري». المصدر: https://archive.org/details/way_Q5",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way-q5.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قناديل الصلاة #01 فريد الأنصاري كتاب مسموع",
@@ -5367,7 +5367,7 @@
   "reader": "عمرو البساطي",
   "category": "العقيدة الإسلامية › الأسماء والصفات",
   "description": "قراءة صوتية لكتاب «شرح الأصبهانية لشيخ الإسلام ابن تيمية». المصدر: https://archive.org/details/Sharh_Asbahaniya",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-sharh-asbahaniya.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المجلس 01",
@@ -5475,7 +5475,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه المرأة",
   "description": "قراءة صوتية لكتاب «جلباب المرأة المسلمة في الكتاب و السنة للشيخ محمد ناصر الدين الألباني». المصدر: https://archive.org/details/Way2sona_20160321_201603",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160321-201603.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -5511,7 +5511,7 @@
   "reader": "",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لكتاب «حصن المسلم». المصدر: https://archive.org/details/hisn-al-moslim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-hisn-al-moslim-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "حصن المسلم من أذكار الكتاب والسنة (1) المقدمة و فضل الذكر",
@@ -5925,7 +5925,7 @@
   "reader": "",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لكتاب «حصن المسلم». المصدر: https://archive.org/details/hisn-al-moslim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-hisn-al-moslim-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "حصن المسلم من أذكار الكتاب والسنة (68) دعاء رؤية الهلال",
@@ -6333,7 +6333,7 @@
   "reader": "",
   "category": "الحديث النبوي › شروح الأربعين",
   "description": "قراءة صوتية لكتاب «شرح الأربعين النووية لإبن دقيق العـيد». المصدر: https://archive.org/details/way2sona_20160321_1524",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160321-1524.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -6381,7 +6381,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «audio صحيح البخاري كامل». المصدر: https://archive.org/details/way2sona_20160321_1519",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160321-1519.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب بدء الوحي- قراءة من كتاب صحيح الامام البخاري",
@@ -6957,7 +6957,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «إسراج الخيول بنظم القواعد الأربع وثلاثة الأصول». المصدر: https://archive.org/details/Esraj_Alkheol",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-esraj-alkheol.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة",
@@ -7053,7 +7053,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «متن الأدب المفرد - Adab Al-Mufrad». المصدر: https://archive.org/details/adabalmufrad_bukhari",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-adabalmufrad-bukhari.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -7407,7 +7407,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «سنن الإمام الحافظ أبي عبد الله محمد بن يزيد بن ماجه القزويني». المصدر: https://archive.org/details/Sonan_Ibn_Majah_201602",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-sonan-ibn-majah-201602.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "سنن ابن ماجه (01) مقدمة سنن ابن ماجه",
@@ -7629,7 +7629,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لكتاب «مذكرة في التجويد للشيخ محمد نبهان مصري». المصدر: https://archive.org/details/m-tajweed",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-m-tajweed.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مذكرة في التجويد (1)",
@@ -7653,7 +7653,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «متن زاد المستقنع في اختصار المقنع». المصدر: https://archive.org/details/Zad_al-Mustaqni",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-zad-al-mustaqni.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة الإصدار",
@@ -7857,7 +7857,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «شرح كتاب نور اليقين في سيرة سيد المرسلين – الشيخ العلامة محمد بن صالح العثيمين». المصدر: https://archive.org/details/way2sona_20160322",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160322.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "1",
@@ -7899,7 +7899,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أشراط الساعة واليوم الآخر",
   "description": "قراءة صوتية لكتاب «قصة المسيح الدجال ونزول عيسى عليه السلام للشيخ الألباني». المصدر: https://archive.org/details/nasralbanee",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-nasralbanee.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قراءة كتاب قصة المسيح الدجال ونزول عيسى عليه السلام للشيخ الألباني- الجزء الاول",
@@ -7929,7 +7929,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لكتاب «بهجة المجالس وأنس المجالس». المصدر: https://archive.org/details/61_20230307",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-61-20230307-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -8301,7 +8301,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لكتاب «بهجة المجالس وأنس المجالس». المصدر: https://archive.org/details/61_20230307",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-61-20230307-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 61",
@@ -8673,7 +8673,7 @@
   "reader": "",
   "category": "الحديث النبوي › علوم الحديث ومصطلحه",
   "description": "قراءة صوتية لكتاب «شرح كتاب التذكرة في علم الحديث و البيقونية -الشيخ عبدالرزاق المهدي». المصدر: https://archive.org/details/3ilmAladithe",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-3ilmaladithe.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "شرح كتاب التذكرة في علم الحديث و البيقونية- الدرس الأول",
@@ -8781,7 +8781,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «ثلاثة الأصول وأدلتها 2». المصدر: https://archive.org/details/khaled_alridwany_2_201502",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-khaled-alridwany-2-201502.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ثلاثة الأصول وأدلتها 2",
@@ -8799,7 +8799,7 @@
   "reader": "عمرو البساطي",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «غريب القرآن المسمى بنزهة القلوب للسجستاني». المصدر: https://archive.org/details/Kitab_Gharib_al-Quran",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-kitab-gharib-al-quran.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "سورة البقرة",
@@ -8847,7 +8847,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «الفوائد للشيخ إبن القيم الجوزية». المصدر: https://archive.org/details/way2sona_20160320_0018",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160320-0018.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الفوائد_1",
@@ -9003,7 +9003,7 @@
   "reader": "",
   "category": "التاريخ › تاريخ موجز",
   "description": "قراءة صوتية لكتاب «ابن الجوزي فضائل القدس». المصدر: https://archive.org/details/A10201_201503",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-a10201-201503.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -9027,7 +9027,7 @@
   "reader": "",
   "category": "الحديث النبوي › شروح الأربعين",
   "description": "قراءة صوتية لكتاب «متن - الاربعون النووية - مقسم حسب الاحاديث». المصدر: https://archive.org/details/nawawi_Book-audio-mp3",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-nawawi-book-audio-mp3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -9291,7 +9291,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «شرح المنظومة الاثرية». المصدر: https://archive.org/details/awadallah-manzoma-reading",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-awadallah-manzoma-reading.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -9357,7 +9357,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «شرح كتاب الأصول الثلاثة لفضيلة الشيخ محمد حسان». المصدر: https://archive.org/details/way2sona_20160321_1658",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160321-1658.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "Up-By-MusleM/مسلم",
@@ -9435,7 +9435,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير ابن أبي حاتم الرازي مسموع». المصدر: https://archive.org/details/tfseer_ebn_aby_hatem",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-tfseer-ebn-aby-hatem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "(٨)_الآية٢٢٨-٢٤٨ -أثر٢٤٩٤",
@@ -9813,7 +9813,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › الإعجاز العلمي",
   "description": "قراءة صوتية لكتاب «اعجاز القرءان فى خلق الانسان». المصدر: https://archive.org/details/khaled_alridwany_17_201707",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-khaled-alridwany-17-201707.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -9879,7 +9879,7 @@
   "reader": "",
   "category": "الحديث النبوي",
   "description": "قراءة صوتية لكتاب «Usool us-Sunnah Imam Ahmad Bin Hanbal - أصول السنة للإمام أحمد». المصدر: https://archive.org/details/AudiobookUsoolUs-sunnahImamAhmadBinHanbal-",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-audiobookusoolus-sunnahimamahmadbinhanbal.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "Usool us-Sunnah Imam Ahmad Bin Hanbal - أصول السنة للإمام أحمد",
@@ -9897,7 +9897,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «شرح كتاب مباحث في علوم القران -الشيخ محمد السعيدي التونسي». المصدر: https://archive.org/details/3ouloumAl9ouran",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-3ouloumal9ouran.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -10011,7 +10011,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «الملخص الفقهي للشيخ صالح بن فوزان الفوزان». المصدر: https://archive.org/details/Molakhas_Fiqhi",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-molakhas-fiqhi-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب الطهارة (1) المقدمة",
@@ -10431,7 +10431,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «الملخص الفقهي للشيخ صالح بن فوزان الفوزان». المصدر: https://archive.org/details/Molakhas_Fiqhi",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-molakhas-fiqhi-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب الحج (10): باب في أحكام الهدي والأضحية",
@@ -10845,7 +10845,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لكتاب «إستمتع بحياتك للشيخ محمد بن عبد الرحمن العريفي». المصدر: https://archive.org/details/way2sona_20160321_1707",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160321-1707.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -11001,7 +11001,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «متن - رياض الصالحين - مقسم حسب الابواب». المصدر: https://archive.org/details/ryad-asalihin",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ryad-asalihin-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[1] باب الإخلاص وإحضار النية في جميع الأعمال والأقوال والأحوال البارزة والخفية",
@@ -11577,7 +11577,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «متن - رياض الصالحين - مقسم حسب الابواب». المصدر: https://archive.org/details/ryad-asalihin",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ryad-asalihin-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[95] كتَاب الأدَب - باب استحباب التبشير والتهنئة بالخير",
@@ -12153,7 +12153,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «متن - رياض الصالحين - مقسم حسب الابواب». المصدر: https://archive.org/details/ryad-asalihin",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ryad-asalihin-v3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[189] كتَاب الفَضَائِل - باب فضل المشي إلى المساجد",
@@ -12729,7 +12729,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «متن - رياض الصالحين - مقسم حسب الابواب». المصدر: https://archive.org/details/ryad-asalihin",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ryad-asalihin-v4.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[283] كتَاب الأمُور المَنهي عَنْهَا - باب تحريم التعذيب بالنار في كل حيوان حَتَّى النملة ونحوها",
@@ -13287,7 +13287,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «حكم الاحتفال بذكرى المولد النبوي صالح بن فوزان الفوزان». المصدر: https://archive.org/details/ar_E7tefal_Be_Zekra_Maowled_A_B",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-e7tefal-be-zekra-maowled-a-b.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "حكم الاحتفال بذكرى المولد النبوي صالح بن فوزان الفوزان",
@@ -13305,7 +13305,7 @@
   "reader": "عبد العزيز إسماعيل",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «التجويد وعلوم القرآن للمؤلف عبدالبديع صقر». المصدر: https://archive.org/details/Tajweed-olom-quran_up-by-ayoub-islam",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-tajweed-olom-quran-up-by-ayoub-islam.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "1-التجويد وعلوم القرآن",
@@ -13341,7 +13341,7 @@
   "reader": "جهاد الدين الشعراوي",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «رسائل من القرآن الجزء 3 بصوت جهاد الدين الشعراوي». المصدر: https://archive.org/details/3_20240604_20240604_1432",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-3-20240604-20240604-1432.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رسائل من القرآن الجزء 3 بصوت جهاد الدين الشعراوي",
@@ -13359,7 +13359,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «المناظرة في القرآن مناظرة ابن قدامة المقدسي». المصدر: https://archive.org/details/20221di5",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20221di5.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المناظرة في القرآن مناظرة ابن قدامة المقدسي",
@@ -13377,7 +13377,7 @@
   "reader": "أحمد عزت",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتاوى اللجنة الدائمة». المصدر: https://archive.org/details/ar_Fatawa_Lajna_Da2ema_A_B_003",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-fatawa-lajna-da2ema-a-b-003.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى اللجنة الدائمة_1",
@@ -13413,7 +13413,7 @@
   "reader": "عمرو البساطي",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «اللؤلؤ المكنون في سيرة النبي المأمون للشيخ موسى العازمي». المصدر: https://archive.org/details/L_Maknoun",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-l-maknoun.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المجلس 1: من بداية الكتاب حتى ص 41",
@@ -13773,7 +13773,7 @@
   "reader": "محمد عبد العاطي عبد اللطيف",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «الإسلام في مواجهة الماديين والملحدين تأليف: الدكتور عبد الكريم الخطيب عربي». المصدر: https://archive.org/details/aa_01_201612",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-aa-01-201612.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الإسلام في مواجهة الماديين والملحدين تأليف: الدكتور عبد الكريم الخطيب عربي",
@@ -13791,7 +13791,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «التعليق المختصر المفيد على كتاب التوحيد للشيخ صالح بن فوزان الفوزان». المصدر: https://archive.org/details/Ata3leq_Mokhtasar",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ata3leq-mokhtasar.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "التعليق المختصر المفيد على كتاب التوحيد_1",
@@ -13851,7 +13851,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «أقسام التوحيد وأقسام الشرك -عبدالعزيز بن عبدالله بن باز». المصدر: https://archive.org/details/A9ssam-tawheed-a9ssam-sherk_ibn-Baz_audio-book",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-a9ssam-tawheed-a9ssam-sherk-ibn-baz-audio-book.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -13875,7 +13875,7 @@
   "reader": "محمد نصر",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «تسهيل الفرائض». المصدر: https://archive.org/details/Tacheel_Fara2ed",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-tacheel-fara2ed.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تسهيل الفرائض 01",
@@ -13947,7 +13947,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «أخصر المختصرات في الفقه على مذهب الإمام أحمد بن حنبل». المصدر: https://archive.org/details/Akhsar_Moukhtasaraat",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-akhsar-moukhtasaraat.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب الطهارة",
@@ -14037,7 +14037,7 @@
   "reader": "عمرو البساطي",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «التسهيل لعلوم التنزيل لابن جزي الكلبي». المصدر: https://archive.org/details/Amro_Elbosaty_1",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-amro-elbosaty-1-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "التسهيل 1: خطبة الكتاب",
@@ -14421,7 +14421,7 @@
   "reader": "عمرو البساطي",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «التسهيل لعلوم التنزيل لابن جزي الكلبي». المصدر: https://archive.org/details/Amro_Elbosaty_1",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-amro-elbosaty-1-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "التسهيل 63: سورة الإسراء من آية 61 حتى آخرها",
@@ -14805,7 +14805,7 @@
   "reader": "يوسف بن جاسم العيناتي",
   "category": "لغة عربية وأدب › النحو والصرف",
   "description": "قراءة صوتية لكتاب «ألفية ابن مالك». المصدر: https://archive.org/details/Alfiyat_ibn-Malik",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-alfiyat-ibn-malik.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ألفية ابن مالك",
@@ -15327,7 +15327,7 @@
   "reader": "عمرو البساطي",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «الداء والدواء لابن القيم». المصدر: https://archive.org/details/Daa_Dawaa",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-daa-dawaa.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المجلس 01: من بداية الكتاب حتى ص 50",
@@ -15411,7 +15411,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «متن دليل الطالب لنيل المطالب على مذهب الإمام أحمد». المصدر: https://archive.org/details/Daleel_At-Talib",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-daleel-at-talib.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "01_ المقدمة",
@@ -15651,7 +15651,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «الجوهرة الفريدة في تحقيق العقيدة». المصدر: https://archive.org/details/Goharh_Farida",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-goharh-farida.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة",
@@ -15801,7 +15801,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير السعدي - تيسير الكريم الرحمن في تفسير كلام المنان». المصدر: https://archive.org/details/ar_Sa3di_AlBaqarah_04",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-sa3di-albaqarah-04-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قراءة تفسير السعدي – سورة الأنفال (1) من الآية (1) إلى الآية (8)",
@@ -16377,7 +16377,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير السعدي - تيسير الكريم الرحمن في تفسير كلام المنان». المصدر: https://archive.org/details/ar_Sa3di_AlBaqarah_04",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-sa3di-albaqarah-04-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قراءة تفسير السعدي – سورة الأعراف (26) من الآية (187) إلى الآية (193)",
@@ -16953,7 +16953,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير السعدي - تيسير الكريم الرحمن في تفسير كلام المنان». المصدر: https://archive.org/details/ar_Sa3di_AlBaqarah_04",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-sa3di-albaqarah-04-v3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قراءة تفسير السعدي – سورة البقرة (54) من الآية (235) إلى الآية (240)",
@@ -17529,7 +17529,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير السعدي - تيسير الكريم الرحمن في تفسير كلام المنان». المصدر: https://archive.org/details/ar_Sa3di_AlBaqarah_04",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-sa3di-albaqarah-04-v4.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قراءة تفسير السعدي – سورة المائدة (1) من الآية (1) إلى الآية (2)",
@@ -18087,7 +18087,7 @@
   "reader": "أبو أحمد رشيد الشيظمي",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «صحيح الترغيب والترهيب». المصدر: https://archive.org/details/sahih_attargheeb",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-sahih-attargheeb.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "01- كتاب الخلاص من صحيح الترغيب والترهيب",
@@ -18543,7 +18543,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «الحيدة والاعتذار مناظرة عبد العزيز بن يحيى الكناني». المصدر: https://archive.org/details/20221do535",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20221do535.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الحيدة والاعتذار مناظرة عبد العزيز بن يحيى الكناني",
@@ -18561,7 +18561,7 @@
   "reader": "",
   "category": "الحديث النبوي › علوم الحديث ومصطلحه",
   "description": "قراءة صوتية لكتاب «الباعث الحثيث شرح اختصار علوم الحديث لابن كثير شرح الشيخ احمد شاكر». المصدر: https://archive.org/details/way2sona_20160321_1701",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way2sona-20160321-1701.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -18621,7 +18621,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لكتاب «بلاغ الرسالة القرآنية من أجل إبصار لآيات الطريق فريد الأنصاري». المصدر: https://archive.org/details/way_42_201604",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-way-42-201604.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "بلاغ الرسالة القرآنية من أجل إبصار لآيات الطريق فريد الأنصاري كتاب مسموع 01",
@@ -18651,7 +18651,7 @@
   "reader": "منصور الجنوبي",
   "category": "الحديث النبوي › أحاديث الأحكام",
   "description": "قراءة صوتية لكتاب «تنبيه الافهام لشرح عمدة الاحكام للشيخ ابن عثيمين بصيغه». المصدر: https://archive.org/details/TanbehAfham06",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-tanbehafham06.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تنبيه الأفهام بشرح عمدة الأحكام_1",
@@ -18735,7 +18735,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «الصلاة - شرح كتاب الترغيب والترهيب - الشيخ د. عزيز فرحان العنزي». المصدر: https://archive.org/details/ketab_al_slat",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ketab-al-slat.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "شرح كتاب الترغيب والترهيب",
@@ -18903,7 +18903,7 @@
   "reader": "عمرو البساطي",
   "category": "السيرة النبوية والخلفاء › الهدي النبوي (زاد المعاد)",
   "description": "قراءة صوتية لكتاب «زاد المعاد في هدي خير العباد للإمام ابن القيم». المصدر: https://archive.org/details/Zad_al-Ma3ad",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-zad-al-ma3ad.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "زاد المعاد 1: من بداية الكتاب حتى صفحة 52",
@@ -19395,7 +19395,7 @@
   "reader": "أحمد عزت",
   "category": "الفلسفة والفكر",
   "description": "قراءة صوتية لكتاب «أدب الاختلاف في الإسلام | طه جابر العلواني». المصدر: https://archive.org/details/khaled_alridwany_002_201711",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-khaled-alridwany-002-201711.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -19467,7 +19467,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لكتاب «حراسة الفضيلة». المصدر: https://archive.org/details/02_20210224",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-02-20210224.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -19509,7 +19509,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين - Riyad-us-Saliheen - الإمام يحيى بن شرف النووي - Imam an-Nawawi». المصدر: https://archive.org/details/Riyad-us-saliheenAudiobook-",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riyad-us-saliheenaudiobook-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رياض الصالحين [1] باب الإخلاص وإحضار النية في جميع الأعمال والأقوال والأحوال البارزة والخفية",
@@ -20085,7 +20085,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين - Riyad-us-Saliheen - الإمام يحيى بن شرف النووي - Imam an-Nawawi». المصدر: https://archive.org/details/Riyad-us-saliheenAudiobook-",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riyad-us-saliheenaudiobook-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رياض الصالحين - كتَاب الأدَب [95] باب استحباب التبشير والتهنئة بالخير",
@@ -20661,7 +20661,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين - Riyad-us-Saliheen - الإمام يحيى بن شرف النووي - Imam an-Nawawi». المصدر: https://archive.org/details/Riyad-us-saliheenAudiobook-",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riyad-us-saliheenaudiobook-v3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 189",
@@ -21237,7 +21237,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين - Riyad-us-Saliheen - الإمام يحيى بن شرف النووي - Imam an-Nawawi». المصدر: https://archive.org/details/Riyad-us-saliheenAudiobook-",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riyad-us-saliheenaudiobook-v4.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 283",
@@ -21795,7 +21795,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أشراط الساعة واليوم الآخر",
   "description": "قراءة صوتية لكتاب «أشراط الساعة للشيخ يوسف بن عبد الله بن يوسف الوابل». المصدر: https://archive.org/details/Achrrat_al_saa",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-achrrat-al-saa.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -21975,7 +21975,7 @@
   "reader": "",
   "category": "الحديث النبوي › شروح الأربعين",
   "description": "قراءة صوتية لكتاب «الأربعون النووية للشيخ عبد العزيز الريس». المصدر: https://archive.org/details/islami-267_20250514",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islami-267-20250514.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -22245,7 +22245,7 @@
   "reader": "ساعد الغامدي",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «المختصر في تفسير القرآن الكريم (الطبعة الخامسة) بصوت الإذاعي أ. ساعد الغامدي وتلاوة الشيخ صابر عبد الحكم». المصدر: https://archive.org/details/Al-Mkhtsr-Fy-At-Tfsyr",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-al-mkhtsr-fy-at-tfsyr-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المختصر في تفسير القرآن الكريم (1) سورة الفاتحة",
@@ -22599,7 +22599,7 @@
   "reader": "ساعد الغامدي",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «المختصر في تفسير القرآن الكريم (الطبعة الخامسة) بصوت الإذاعي أ. ساعد الغامدي وتلاوة الشيخ صابر عبد الحكم». المصدر: https://archive.org/details/Al-Mkhtsr-Fy-At-Tfsyr",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-al-mkhtsr-fy-at-tfsyr-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المختصر في تفسير القرآن الكريم (58) سورة المجادلة",
@@ -22953,7 +22953,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «تاريخ الفقه الإسلامي الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230103_20230103_1601",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230103-20230103-1601.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تاريخ الفقه الإسلامي الدكتور عمر سليمان الأشقر",
@@ -22971,7 +22971,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «الفتاوى الشرعية في المسائل العصرية لعلماء البلد الحرام -د. خالد بن عبد الرحمن بن علي الجريسي». المصدر: https://archive.org/details/Islamic_Tape-261_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-261-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الفتاوى الشرعية_1",
@@ -23307,7 +23307,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أشراط الساعة واليوم الآخر",
   "description": "قراءة صوتية لكتاب «القيامة الصغرى الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230103_20230103_1420",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230103-20230103-1420.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "القيامة الصغرى الدكتور عمر سليمان الأشقر",
@@ -23325,7 +23325,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «غزوات الرسول ﷺ وسراياه». المصدر: https://archive.org/details/20220826_20220826_2004",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20220826-20220826-2004.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "غزوات الرسول ﷺ وسراياه",
@@ -23343,7 +23343,7 @@
   "reader": "سعيد عثمان",
   "category": "الفقه وأصوله › فقه المرأة",
   "description": "قراءة صوتية لكتاب «فتاوى المرأة المسلمة في العبادات والمعاملات -محمد الخشت». المصدر: https://archive.org/details/Islamic_Tape-265_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-265-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى المرأه المسلمة في العبادات والمعاملات_1",
@@ -23451,7 +23451,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لكتاب «غاية المريد في علم التجويد _عبد اللطيف الغامدي». المصدر: https://archive.org/details/Islamic_Tape-294_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-294-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "غاية المريد في علم التجويد _1",
@@ -23547,7 +23547,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «التجويد وعلوم القرآن _عبد البديع صقر». المصدر: https://archive.org/details/Islamic_Tape-286_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-286-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "التجويد وعلوم القرآن_1",
@@ -23583,7 +23583,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "الحديث النبوي › أحاديث الأحكام",
   "description": "قراءة صوتية لكتاب «الصلاة – من بلوغ المرام من أدلة الأحكام لابن حجر العسقلاني – جميلة». المصدر: https://archive.org/details/Bulugh_almaram",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-bulugh-almaram.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الصلاة – من بلوغ المرام من أدلة الأحكام لابن حجر العسقلاني – جميلة",
@@ -23601,7 +23601,7 @@
   "reader": "أحمد عزت",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير جزء عم - تأليف_عبدالله الوهيبي». المصدر: https://archive.org/details/Islamic_Tape-293_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-293-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تفسير جزء عم_1",
@@ -23685,7 +23685,7 @@
   "reader": "محمد سعيد عرام",
   "category": "متفرقات",
   "description": "قراءة صوتية لكتاب «فتح القدير-للإمام محمد علي الشوكاني». المصدر: https://archive.org/details/Islamic_Tape-295_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-295-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتح القدير_1",
@@ -23841,7 +23841,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › الإعجاز العلمي",
   "description": "قراءة صوتية لكتاب «نماذج من الإعجاز العلمي في القرآن-محمد محمود صلاح». المصدر: https://archive.org/details/Islamic_Tape-303_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-303-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نماذج من الإعجاز العلمي في القرآن1",
@@ -23865,7 +23865,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «لباب النقول في أسباب النزول السيوطي - Lubab an-Naqul fi Asbab an-Nuzul by As-Suyuti Audio». المصدر: https://archive.org/details/LubabNuqulSuyuti",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-lubabnuqulsuyuti.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "asbab-nozol- 001",
@@ -23967,7 +23967,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «شرح العقيدة الطحاوية للشيخ منصور السمارى». المصدر: https://archive.org/details/islami-403_20250604",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islami-403-20250604.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -24033,7 +24033,7 @@
   "reader": "",
   "category": "الحديث النبوي › شروح الأربعين",
   "description": "قراءة صوتية لكتاب «الأربعون النووية». المصدر: https://archive.org/details/24.-hadith-24-allahs-grace-favour-forbidden-injustices-for-himself-muslim-2577_202502",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-24-hadith-24-allahs-grace-favour-forbidden-injustices-for-hi.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -24315,7 +24315,7 @@
   "reader": "",
   "category": "متفرقات",
   "description": "قراءة صوتية لكتاب «مختصر كتاب إحياء الآثار دراسة عقدية». المصدر: https://archive.org/details/20240401_20240401_1255",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20240401-20240401-1255.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مختصر كتاب إحياء الآثار دراسة عقدية",
@@ -24333,7 +24333,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أشراط الساعة واليوم الآخر",
   "description": "قراءة صوتية لكتاب «القيامة الكبرى الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230103_20230103_1429",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230103-20230103-1429.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "القيامة الكبرى الدكتور عمر سليمان الأشقر",
@@ -24351,7 +24351,7 @@
   "reader": "أحمد عزت",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «فنون الأفنان في عجائب علوم القرآن-الإمام ابن الجوزي». المصدر: https://archive.org/details/Islamic_Tape-297_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-297-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": ":فنون الأفنان في عجائب علوم القرآن _1",
@@ -24507,7 +24507,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «من أحكام القرآن -محمد بن صالح العثيمين». المصدر: https://archive.org/details/Islamic_Tape-302_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-302-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "برامج من أحكام القرآن_1",
@@ -24615,7 +24615,7 @@
   "reader": "عبدالعزيز الصيني",
   "category": "متفرقات",
   "description": "قراءة صوتية لكتاب «متون طالب العلم». المصدر: https://archive.org/details/Mottoon_Talib_Elm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-mottoon-talib-elm.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقدمة",
@@ -24735,7 +24735,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "الحديث النبوي › أحاديث الأحكام",
   "description": "قراءة صوتية لكتاب «الصيام – من بلوغ المرام من أدلة الأحكام لابن حجر العسقلاني – جميلة». المصدر: https://archive.org/details/ramadan_20160518",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ramadan-20160518.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الصيام – من بلوغ المرام من أدلة الأحكام لابن حجر العسقلاني – جميلة",
@@ -24753,7 +24753,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «القضاء والقدر الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230103_20230103_1447",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230103-20230103-1447.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "القضاء والقدر الدكتور عمر سليمان الأشقر",
@@ -24771,7 +24771,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › الهدي النبوي (زاد المعاد)",
   "description": "قراءة صوتية لكتاب «زاد المعاد». المصدر: https://archive.org/details/079-419-478_202203",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-079-419-478-202203.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-المجلد الأول من ص {5} إلى ص {52}",
@@ -25263,7 +25263,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «شرح العقيدة الطحاوية قناة نجرد». المصدر: https://archive.org/details/islami-405_202506",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islami-405-202506.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -25323,7 +25323,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "الحديث النبوي › أحاديث الأحكام",
   "description": "قراءة صوتية لكتاب «بلوغ المرام من أدلة الأحكام (لابن حجر العسقلاني) جميلة». المصدر: https://archive.org/details/BulughAl-Maram_201606",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-bulughal-maram-201606.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -25473,7 +25473,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «أبواب متن كتاب التوحيد لمؤلفه محمد بن عبد الوهاب». المصدر: https://archive.org/details/Kitab__Tawhid",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-kitab-tawhid.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "01- (كتاب التوحيد ( المقدمة",
@@ -25887,7 +25887,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتوى في أحكام الحيض والنفاس -محمد بن صالح العثيمين». المصدر: https://archive.org/details/Islamic_Tape-269_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-269-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى في أحكام الحيض والنفاس_1",
@@ -25923,7 +25923,7 @@
   "reader": "عبد الملك عبد الرحيم",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «مباحث في علوم القرآن_صبحي الصالح». المصدر: https://archive.org/details/Islamic_Tape-300_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-300-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مباحث في علوم القرآن _1",
@@ -26115,7 +26115,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «مرشد المفسرين والمحدثين- جلال الدين عبدالرحمن بن أبي بكر السيوطي». المصدر: https://archive.org/details/Islamic_Tape-301_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-301-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مرشد المفسرين والمحدثين_1",
@@ -26199,7 +26199,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «معراج النفوس المطمئنة (الجزء الثاني) لأنّك الله». المصدر: https://archive.org/details/20230906_20230906_0153",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230906-20230906-0153.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "معراج النفوس المطمئنة (الجزء الثاني) لأنّك الله",
@@ -26217,7 +26217,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «عالم الجن والشياطين الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230102_20230102_2324",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230102-20230102-2324.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "عالم الجن والشياطين الدكتور عمر سليمان الأشقر",
@@ -26235,7 +26235,7 @@
   "reader": "",
   "category": "الحديث النبوي › أحاديث الأحكام",
   "description": "قراءة صوتية لكتاب «بلوغ المرام». المصدر: https://archive.org/details/Boulough_al-Maram",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-boulough-al-maram.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "(1) كتاب الطهارة",
@@ -26367,7 +26367,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «عالم الملائكة الأبرار الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230102_20230102_2230",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230102-20230102-2230.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "عالم الملائكة الأبرار الدكتور عمر سليمان الأشقر",
@@ -26385,7 +26385,7 @@
   "reader": "أحمد عزت",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «الفتاوى المكية -الشيخ محمد بن صالح العثيمين». المصدر: https://archive.org/details/Islamic_Tape-262_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-262-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الفتاوى المكية_1",
@@ -26409,7 +26409,7 @@
   "reader": "محمد مهند السوادي",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «التداوي بالقرآن الكريم والاستشفاء بالرقى والتعاويذ -محمد سليم». المصدر: https://archive.org/details/Islamic_Tape-287_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-287-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "التداوي بالقرآن الكريم والاستشفاء بالرقى والتعاويذ_1",
@@ -26457,7 +26457,7 @@
   "reader": "سعيد عثمان",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «التفسير الموضوعي لآيات التوحيد في القرآن _عبد العزيز الدردير». المصدر: https://archive.org/details/Islamic_Tape-288_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-288-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "التفسير الموضوعي لآيات التوحيد في القرآن_1",
@@ -26613,7 +26613,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «وجوب أداء الصلاة في جماعة عبد العزيز بن عبد الله بن باز». المصدر: https://archive.org/details/ar_BenBaz_Wogoob_Salat_Al_Gmah3ah_201502",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-benbaz-wogoob-salat-al-gmah3ah-201502.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "وجوب أداء الصلاة في جماعة عبد العزيز بن عبد الله بن باز",
@@ -26631,7 +26631,7 @@
   "reader": "",
   "category": "الفقه وأصوله › أصول الفقه",
   "description": "قراءة صوتية لكتاب «النظم الصغير من مختصر التحرير في أصول الفقه». المصدر: https://archive.org/details/N_S_Mokhtasar_Tahrir",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-n-s-mokhtasar-tahrir.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "01",
@@ -26823,7 +26823,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «روضة الأنوار في سيرة النبي المختار لصفي الرحمن المباركفوري». المصدر: https://archive.org/details/Roudhah_al-Anwar",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-roudhah-al-anwar.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقطع 01",
@@ -26949,7 +26949,7 @@
   "reader": "",
   "category": "الفلسفة والفكر",
   "description": "قراءة صوتية لكتاب «مآلات الخطاب المدني | إبراهيم السكران». المصدر: https://archive.org/details/khtab-mdni",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-khtab-mdni.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -27147,7 +27147,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الردود على الفرق والمخالفين",
   "description": "قراءة صوتية لكتاب «رسالة نواقض الإسلام للإمام المجدد محمد بن عبد الوهاب». المصدر: https://archive.org/details/ar_10_Contradictions_To_Islam_Shuwaihi",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-ar-10-contradictions-to-islam-shuwaihi.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نواقض الإسلام... الأول: الشرك في عبادة الله تعالى",
@@ -27219,7 +27219,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «المجتبى من السنن والمعروف بسنن النسائي». المصدر: https://archive.org/details/Sonan_AL_Nasa2ee",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-sonan-al-nasa2ee.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "سنن النسائي (01) كتاب الطهارة",
@@ -27531,7 +27531,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «آفاق فكرية في الأمثال القرآنية-د. محمد رأفت سعيد». المصدر: https://archive.org/details/Islamic_Tape-284_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-284-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "آفاق فكرية في الأمثال القرآنية1",
@@ -27585,7 +27585,7 @@
   "reader": "الدكتور محمد السبيين",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «هداية الطريق من رسائل وفتاوى -حمد بن عتيق». المصدر: https://archive.org/details/Islamic_Tape-270_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-270-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "هداية الطريق من رسائل وفتاوى_1",
@@ -27657,7 +27657,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أشراط الساعة واليوم الآخر",
   "description": "قراءة صوتية لكتاب «الجنة والنار الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230103_20230103_1455",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230103-20230103-1455.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجنة والنار الدكتور عمر سليمان الأشقر",
@@ -27675,7 +27675,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «الرسل والرسالات الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230103_20230103_1408",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230103-20230103-1408.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الرسل والرسالات الدكتور عمر سليمان الأشقر",
@@ -27693,7 +27693,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «مختصر صحيح مسلم _محمد خير رمضان يوسف». المصدر: https://archive.org/details/Mokhtasar_Saheeh_Moslem_Audio_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-mokhtasar-saheeh-moslem-audio-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قراءة مختصر صحيح مسلم (1) كتاب الإيمان (1)",
@@ -28167,7 +28167,7 @@
   "reader": "أحمد عزت",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «فضائل القرآن وبركاته-محمد إبراهيم سليم». المصدر: https://archive.org/details/Islamic_Tape-296_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-296-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فضائل القرآن وبركاته_1",
@@ -28191,7 +28191,7 @@
   "reader": "أحمد بن صالح المرشد",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتاوى مهمة تتعلق بالصلاة -عبد العزيز بن عبد الله بن باز». المصدر: https://archive.org/details/Islamic_Tape-267_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-267-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى مهمة تتعلق بالصلاة_1",
@@ -28227,7 +28227,7 @@
   "reader": "الدكتور عبد العزيز إسماعيل",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لكتاب «العميد في علم التجويد-محمود بسة». المصدر: https://archive.org/details/Islamic_Tape-289_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-289-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العميد في علم التجويد_1",
@@ -28347,7 +28347,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «المختصر في تفسير القرآن الكريم». المصدر: https://archive.org/details/Almkhtasar_fi_Altafsir",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-almkhtasar-fi-altafsir-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "من أول سورة الشورى إلى الآية 9",
@@ -28737,7 +28737,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «المختصر في تفسير القرآن الكريم». المصدر: https://archive.org/details/Almkhtasar_fi_Altafsir",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-almkhtasar-fi-altafsir-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تفسير سورة القمر من الآية 43 إلى نهاية السورة",
@@ -29121,7 +29121,7 @@
   "reader": "منصور الجنوبي",
   "category": "الحديث النبوي › أحاديث الأحكام",
   "description": "قراءة صوتية لكتاب «تنبيه الأفهام بشرح عمدة الأحكام للشيخ العلامة محمد بن صالح العثيمين». المصدر: https://archive.org/details/Tanbeh-Afham_Ebn-Othaimeen",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-tanbeh-afham-ebn-othaimeen.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تنبيه الأفهام بشرح عمدة الأحكام_1",
@@ -29205,7 +29205,7 @@
   "reader": "عمرو البساطي",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لكتاب «الإبكار بقواعد الأذكار». المصدر: https://archive.org/details/20241230_20241230_1231",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20241230-20241230-1231.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الإبكار بقواعد الأذكار ١",
@@ -29337,7 +29337,7 @@
   "reader": "",
   "category": "متفرقات",
   "description": "قراءة صوتية لكتاب «مختصر منهاج القاصدين | ابن قدامة المقدسي». المصدر: https://archive.org/details/khaled_alridwany_31_201710",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-khaled-alridwany-31-201710.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -29541,7 +29541,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي",
   "description": "قراءة صوتية لكتاب «متن المختار للفتوى - فقه حنفي». المصدر: https://archive.org/details/jnnatalfirdos_gmail_08",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-jnnatalfirdos-gmail-08.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -29607,7 +29607,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «العقيدة في الله الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/20230102_20230102_1437",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20230102-20230102-1437.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العقيدة في الله الدكتور عمر سليمان الأشقر",
@@ -29625,7 +29625,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين». المصدر: https://archive.org/details/Riad_Alsalheen__AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[1] باب الإخلاص وإحضار النية في جميع الأعمال والأقوال والأحوال البارزة والخفية",
@@ -30195,7 +30195,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين». المصدر: https://archive.org/details/Riad_Alsalheen__AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[94] كتَاب الأدَب - باب إكرام الضيف",
@@ -30765,7 +30765,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين». المصدر: https://archive.org/details/Riad_Alsalheen__AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-v3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[187] كتَاب الفَضَائِل - باب فضل الصلوات",
@@ -31335,7 +31335,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين». المصدر: https://archive.org/details/Riad_Alsalheen__AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-v4.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 280",
@@ -31905,7 +31905,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير القرآن العظيم للحافظ أبي الفداء عماد الدين إسماعيل بن عمر بن كثير». المصدر: https://archive.org/details/Islamic_Tape-13_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-13-up-by-muslem-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تفسير سورة الفاتحة_1",
@@ -32385,7 +32385,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير القرآن العظيم للحافظ أبي الفداء عماد الدين إسماعيل بن عمر بن كثير». المصدر: https://archive.org/details/Islamic_Tape-13_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-13-up-by-muslem-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تفسير سورة البقرة_71",
@@ -32865,7 +32865,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير القرآن العظيم للحافظ أبي الفداء عماد الدين إسماعيل بن عمر بن كثير». المصدر: https://archive.org/details/Islamic_Tape-13_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-13-up-by-muslem-v3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تفسير سورة الواقعة_1",
@@ -33339,7 +33339,7 @@
   "reader": "أحمد عزت",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتاوى وأقضية عمر بن الخطاب رضي الله عنه -محمد الهلاوي». المصدر: https://archive.org/details/Islamic_Tape-268_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-268-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى وأقضية عمر بن الخطاب رضي الله عنه _1",
@@ -33483,7 +33483,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «صحيح مسلم». المصدر: https://archive.org/details/moslim_audio",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-moslim-audio.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -34071,7 +34071,7 @@
   "reader": "ميسر سهيل",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «الفوائد_ابن القيم_ميسر سهيل». المصدر: https://archive.org/details/Islamic_Tape-290_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-290-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الفوائد_1",
@@ -34227,7 +34227,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «كلمات القرآن تفسير وبيان-حسنين محمد مخلوف». المصدر: https://archive.org/details/Islamic_Tape-299_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-299-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كلمات القرآن تفسير وبيان_1",
@@ -34317,7 +34317,7 @@
   "reader": "عمرو البساطي",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية واحدة لكتاب «الروض المربع» بصوت الشيخ عمرو البساطي، مقسمة على جزأين — هذا الجزء الأول (من المقدمة إلى كتاب البيع).\nالمصدر: https://archive.org/details/Rawdh_Murbi3",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-rawdh-murbi3-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الروض المربع ١ مقدمة التحقيق/ترجمة الحجاوي/ترجمة البهوتي",
@@ -34641,7 +34641,7 @@
   "reader": "عمرو البساطي",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية واحدة لكتاب «الروض المربع» بصوت الشيخ عمرو البساطي، مقسمة على جزأين — هذا الجزء الثاني (من باب الشروط في البيع إلى كتاب الإقرار).\nالمصدر: https://archive.org/details/Rawdh_Murbi3",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-rawdh-murbi3-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الروض المربع ٥٣ باب الشروط في البيع",
@@ -34959,7 +34959,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › الأسماء والصفات",
   "description": "قراءة صوتية لكتاب «شرح العقيدة الواسطية للشيخ احمد عزت». المصدر: https://archive.org/details/islami-588_20250703",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islami-588-20250703.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -35031,7 +35031,7 @@
   "reader": "أحمد عزت",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتاوى التعزية (تجهيز الميت –الغسل- مجمل أهل السنة في العقيدة) - الشيخ محمد بن صالح العثيمين». المصدر: https://archive.org/details/Islamic_Tape-263_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-263-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى التعزية_1",
@@ -35067,7 +35067,7 @@
   "reader": "د. علي بشير أحمد",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «المختصر في السيرة النبوية للشيخ موسى العازمي / قراءة د. علي بشير أحمد». المصدر: https://archive.org/details/Mokhtasar__fi_Sirra",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-mokhtasar-fi-sirra-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الحلقة (1) | النسب النبوي الشريف",
@@ -35613,7 +35613,7 @@
   "reader": "د. علي بشير أحمد",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «المختصر في السيرة النبوية للشيخ موسى العازمي / قراءة د. علي بشير أحمد». المصدر: https://archive.org/details/Mokhtasar__fi_Sirra",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-mokhtasar-fi-sirra-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الحلقة (117) | بدء القتال وشدة أبي دجانة رضي الله عنه",
@@ -36159,7 +36159,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «متن الجمع بين الصحيحين للإشبيلي مهذبا للحفاظ». المصدر: https://archive.org/details/Jam3_bayna_Sahihain",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-jam3-bayna-sahihain.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ح1-13",
@@ -36627,7 +36627,7 @@
   "reader": "أحمد عزت",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «فتاوى اللجنة الدائمة-اللجنة الدائمة للبحوث العلمية والإفتاء». المصدر: https://archive.org/details/Islamic_Tape-264_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-264-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فتاوى اللجنة الدائمة_1",
@@ -37239,7 +37239,7 @@
   "reader": "أحمد عزت",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «القرآن الشافي-محمد إبراهيم سليم». المصدر: https://archive.org/details/Islamic_Tape-291_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-291-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -37275,7 +37275,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لكتاب «موطأ الإمام مالك». المصدر: https://archive.org/details/Mowata2_Malek",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-mowata2-malek.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "01- كتاب وقوت الصلاة",
@@ -37653,7 +37653,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لكتاب «لأنّك اللهُ رحلةٌ إلى السماء السابعة». المصدر: https://archive.org/details/20221225_20221225_1353",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-20221225-20221225-1353.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "لأنّك اللهُ رحلةٌ إلى السماء السابعة",
@@ -37671,7 +37671,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «متن كتاب التوحيد». المصدر: https://archive.org/details/Kitaab_Tawhid",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-kitaab-tawhid.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "01- كتاب التوحيد وقول الله تعالى ( وما خلقت الجن والإنس إلا ليعبدون )",
@@ -37899,7 +37899,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «التوحيد الذي هو حق الله على العبيد». المصدر: https://archive.org/details/Kitab_Tawheed_Shuwaihi",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-kitab-tawheed-shuwaihi.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قول الله تعالى (وَمَا خَلَقْتُ الْجِنَّ وَالإِنسَ إِلَّا لِيَعْبُدُونِ )",
@@ -38313,7 +38313,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «كشف الشبهات». المصدر: https://archive.org/details/khaled_alridwany_201412",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-khaled-alridwany-201412.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كشف الشبهات [ قراءة صوتية ]",
@@ -38343,7 +38343,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «Lubab an-Nuqul fi Asbab an-Nuzul by as-Suyuti - لباب النقول في اسباب النزول السيوطي». المصدر: https://archive.org/details/Lubab",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-lubab.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "1. Asbab an-Nuzul",
@@ -38445,7 +38445,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «شرح العقيدة الطحاوية قناة عابر سبيل». المصدر: https://archive.org/details/islami-406_202506",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islami-406-202506.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 1",
@@ -38511,7 +38511,7 @@
   "reader": "ماجد بن مصطفى يوسف",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «زاد المستقنع بتحقيق الشيخ د. عبدالمحسن القاسم». المصدر: https://archive.org/details/Al-Zaad",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-al-zaad.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "00- المقدمة",
@@ -38703,7 +38703,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لكتاب «قواعد التجويد-عبد العزيز بن عبد الفتاح قاري». المصدر: https://archive.org/details/Islamic_Tape-298_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-298-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "قواعد التجويد_1.",
@@ -38757,7 +38757,7 @@
   "reader": "مشاري العفاسي",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «متن الدرة المضية في القراءات الثلاث المتممة للقراءات العشر بصوت الشيخ مشاري العفاسي». المصدر: https://archive.org/details/al-Dura_Afassy-mp3",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-al-dura-afassy-mp3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الدرة المضية - 1 المقدمة",
@@ -39009,7 +39009,7 @@
   "reader": "مروان أمان",
   "category": "التفسير وعلوم القرآن › الإعجاز العلمي",
   "description": "قراءة صوتية لكتاب «إعجاز القرآن في خلق الإنسان_محمد كمال عبد العزيز». المصدر: https://archive.org/details/Islamic_Tape-285_uP_bY_mUSLEm",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-islamic-tape-285-up-by-muslem.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "إعجاز القرآن في خلق الإنسان_1",
@@ -39117,7 +39117,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لكتاب «العقيدة في ضوء الكتاب والسنة الدكتور عمر سليمان الأشقر». المصدر: https://archive.org/details/031_20230101",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-031-20230101.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-العقيدة في الله ص {11} إلى ص {46}",
@@ -39399,7 +39399,7 @@
   "reader": "",
   "category": "الفقه وأصوله › أصول الفقه",
   "description": "قراءة صوتية لكتاب «إعلام الموقعين عن رب العالمين». المصدر: https://archive.org/details/004_20221115_20221115_2226",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-004-20221115-20221115-2226.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "1-من ص {3} إلى ص {55}",
@@ -39471,7 +39471,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لكتاب «التبيان في أيمان القرآن». المصدر: https://archive.org/details/007_20221024",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-007-20221024.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-بداية الكتاب ص {3} إلى ص {50}",
@@ -39567,7 +39567,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «الرحيق المختوم». المصدر: https://archive.org/details/022_20210927_202109",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-022-20210927-202109.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المجلس الأول",
@@ -39711,7 +39711,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين من كلام سيد المرسلين للإمام يحيى بن شرف الدين النووي». المصدر: https://archive.org/details/Riad_Alsalheen_AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-2-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رياض الصالحين [1] باب الإخلاص وإحضار النية في جميع الأعمال والأقوال والأحوال البارزة والخفية",
@@ -40281,7 +40281,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين من كلام سيد المرسلين للإمام يحيى بن شرف الدين النووي». المصدر: https://archive.org/details/Riad_Alsalheen_AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-2-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رياض الصالحين - كتَاب الأدَب [94] باب إكرام الضيف",
@@ -40851,7 +40851,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين من كلام سيد المرسلين للإمام يحيى بن شرف الدين النووي». المصدر: https://archive.org/details/Riad_Alsalheen_AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-2-v3.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رياض الصالحين - كتَاب الفَضَائِل [187] باب فضل الصلوات",
@@ -41421,7 +41421,7 @@
   "reader": "",
   "category": "الحديث النبوي › الترغيب والترهيب",
   "description": "قراءة صوتية لكتاب «رياض الصالحين من كلام سيد المرسلين للإمام يحيى بن شرف الدين النووي». المصدر: https://archive.org/details/Riad_Alsalheen_AlDuraihim",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-riad-alsalheen-alduraihim-2-v4.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء 280",
@@ -41991,7 +41991,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لكتاب «فتح المجيد شرح كتاب التوحيد». المصدر: https://archive.org/details/001-3-112_202203",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-001-3-112-202203.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-من ص {3} إلى ص {112}",
@@ -42135,7 +42135,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لكتاب «إغاثة اللهفان في مصايد الشيطان». المصدر: https://archive.org/details/029-1027-1073_202203",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-029-1027-1073-202203.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-من ص {3} إلى ص {28}",
@@ -42333,7 +42333,7 @@
   "reader": "",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لكتاب «الأذكار للإمام النووي». المصدر: https://archive.org/details/025-624-664_202203",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-025-624-664-202203.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-من ص {27} إلى ص {48}",
@@ -42495,7 +42495,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «الصلاة». المصدر: https://archive.org/details/002_20221025_202210",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-002-20221025-202210.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-بداية الكتاب ص {3} إلى ص {40}",
@@ -42555,7 +42555,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «التفسير الميسر». المصدر: https://archive.org/details/002_20210927_202109",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-002-20210927-202109-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "1 - سورة الفاتحة",
@@ -42909,7 +42909,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «التفسير الميسر». المصدر: https://archive.org/details/002_20210927_202109",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-002-20210927-202109-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "58 - سورة المجادلة",
@@ -43263,7 +43263,7 @@
   "reader": "",
   "category": "الحديث النبوي",
   "description": "قراءة صوتية لكتاب «معالم السنة النبوية». المصدر: https://archive.org/details/019_20220312",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-019-20220312.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-العقيدة من باب أركان الإسلام والإيمان",
@@ -43557,7 +43557,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير السعدي». المصدر: https://archive.org/details/002_20210904",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-002-20210904-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "سورة الفاتحة",
@@ -43911,7 +43911,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لكتاب «تفسير السعدي». المصدر: https://archive.org/details/002_20210904",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-002-20210904-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "سورة المجادلة",
@@ -44265,7 +44265,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء",
   "description": "قراءة صوتية لكتاب «الفروسية المُحمدية». المصدر: https://archive.org/details/003_20221115_20221115_1823",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-003-20221115-20221115-1823.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "1-من ص {3} إلى ص {51}",
@@ -44337,7 +44337,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «مختصر سيرة الرسول ﷺ». المصدر: https://archive.org/details/006-158-158-184_202209",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-006-158-158-184-202209.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-نسَب النبي صلى الله عليه وسلم من صفحة {51} إلى صفحة {74}",
@@ -44403,7 +44403,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «تهذيب سيرة ابن هشام لعبد السلام هارون». المصدر: https://archive.org/details/004-159-211_202208",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-004-159-211-202208.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-بداية الكتاب إلى الصفحة {57}",
@@ -44457,7 +44457,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «جلاء الأفهام في فضل الصلاة والسلام على خير الأنام ﷺ». المصدر: https://archive.org/details/013_20221017",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-013-20221017.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-مقدمة المؤلف {3} إلى ص {52}",
@@ -44547,7 +44547,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لكتاب «رفع اليدين في الصلاة». المصدر: https://archive.org/details/001_20221116",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-001-20221116.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-المجلس الأول من ص {3} إلى ص {56}",
@@ -44601,7 +44601,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «متن أخصر المختصرات». المصدر: https://archive.org/details/005_20220312",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-005-20220312.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-مقدمة المصنف وكتاب الطهارة",
@@ -44691,7 +44691,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «الرَّوض المُربِع». المصدر: https://archive.org/details/025_20231115_20231115_1327",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-025-20231115-20231115-1327-v1.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-{مقدمة التحقيق} ويليه {ترجمة الحجاويِّ} ويليه {ترجمة البُهُوتيِّ}",
@@ -45015,7 +45015,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه مذهبي › حنبلي",
   "description": "قراءة صوتية لكتاب «الرَّوض المُربِع». المصدر: https://archive.org/details/025_20231115_20231115_1327",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-025-20231115-20231115-1327-v2.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "053-باب الشروط في البيع",
@@ -45333,7 +45333,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق › أعمال القلوب",
   "description": "قراءة صوتية لكتاب «الداء والدواء». المصدر: https://archive.org/details/011-473-540_202203",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-011-473-540-202203.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-من بداية الكتاب حتى ص {50}",
@@ -45417,7 +45417,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لكتاب «السيرة النبوية في ضوء المصادر الأصلية». المصدر: https://archive.org/details/001_20220910",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-001-20220910.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-من ص {9} تقديم- إلى ص {165}",
@@ -45459,7 +45459,7 @@
   "reader": "",
   "category": "الحديث النبوي",
   "description": "قراءة صوتية لكتاب «الوجيز في السنة النبوية». المصدر: https://archive.org/details/013-315-359",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ia-013-315-359.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "001-من: المقدمة ص {7} إلى ص {31}",
@@ -45585,7 +45585,7 @@
   "reader": "حمد الدريهم ومحمد بن علي العرفج",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«الوسائل المفيدة للحياة السعيدة»، تأليف عبد الرحمن بن ناصر السعدي.\nالمصدر: islamhouse.com\nالقارئ: حمد الدريهم ومحمد بن علي العرفج\nhttps://islamhouse.com/ar/audios/68879/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-68879.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الوسائل المفيدة للحياة السعيدة [ قراءة صوتية ]",
@@ -45607,7 +45607,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«حائية ابن أبي داود».\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/580846/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-580846.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "حائية ابن أبي داود [ كتاب صوتي ]",
@@ -45629,7 +45629,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«أعلام السنة المنشورة لاعتقاد الطائفة الناجية المنصورة»، تأليف حافظ بن أحمد الحكمي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424460/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424460.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "أعلام السنة المنشورة في اعتقاد الطائفة المنصورة [ 200 سؤال وجواب في العقيدة ] (1)",
@@ -45667,7 +45667,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«أصول الإيمان»، تأليف محمد بن عبد الوهاب.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424455/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424455.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "أصول الإيمان [ كتاب صوتي ]",
@@ -45689,7 +45689,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«فضل الإسلام»، تأليف محمد بن عبد الوهاب.\nالمصدر: islamhouse.com\nالقارئ: سليمان بن محمد الشويهي\nhttps://islamhouse.com/ar/audios/325910/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-325910.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "باب فضل الإسلام",
@@ -45759,7 +45759,7 @@
   "reader": "محمد بن جميل زينو",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«أسئلة وأجوبة في العقيدة»، تأليف محمد بن جميل زينو.\nالمصدر: islamhouse.com\nالقارئ: محمد بن جميل زينو\nhttps://islamhouse.com/ar/audios/314664/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-314664.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "أسئلة وأجوبة في العقيدة [ قراءة صوتية ]",
@@ -45781,7 +45781,7 @@
   "reader": "أحمد عزت",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«شرح العقيدة الواسطية للشيخ محمد خليل هراس»، تأليف محمد خليل هراس.\nالمصدر: islamhouse.com\nالقارئ: أحمد عزت\nhttps://islamhouse.com/ar/audios/276685/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-276685.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "من المقدمه حتى قوله (ولا يلحدون في أسماء الله وآياته)",
@@ -45835,7 +45835,7 @@
   "reader": "محمد بن صالح العثيمين",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«كيف يتطهر المريض ويصلي»، تأليف محمد بن صالح العثيمين.\nالمصدر: islamhouse.com\nالقارئ: محمد بن صالح العثيمين\nhttps://islamhouse.com/ar/audios/213204/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-213204.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رسالة : كيف يتطهر المريض ويصلي [قراءة صوتية]",
@@ -45857,7 +45857,7 @@
   "reader": "محمد بن صالح العثيمين",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«رسالة في الوضوء والغسل والصلاة»، تأليف محمد بن صالح العثيمين.\nالمصدر: islamhouse.com\nالقارئ: محمد بن صالح العثيمين\nhttps://islamhouse.com/ar/audios/213203/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-213203.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "رسالة في الوضوء والغسل والصلاة [قراءة صوتية]",
@@ -45879,7 +45879,7 @@
   "reader": "عبد العزيز بن باز",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«كيفية صلاة النبي صلى الله عليه وسلم»، تأليف عبد العزيز بن باز.\nالمصدر: islamhouse.com\nالقارئ: عبد العزيز بن باز\nhttps://islamhouse.com/ar/audios/213201/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-213201.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب صفة صلاة النبي صلى الله عليه وسلم [قراءة صوتية]",
@@ -45901,7 +45901,7 @@
   "reader": "يوسف بن صالح العقيل وياسر الفيلكاوي وإبراهيم الأنصاري",
   "category": "الحديث النبوي › شروح الأربعين",
   "description": "قراءة صوتية لـ«قراءة لمتن الأربعين النووية»، تأليف أبو زكريا النووي.\nالمصدر: islamhouse.com\nالقارئ: يوسف بن صالح العقيل وياسر الفيلكاوي وإبراهيم الأنصاري\nhttps://islamhouse.com/ar/audios/4458/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4458.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الأربعون النووية مع زيادة ابن رجب، قراءة: إبراهيم الأنصاري",
@@ -45947,7 +45947,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«شروط الصلاة وأركانها وواجباتها»، تأليف محمد بن عبد الوهاب.\nالمصدر: islamhouse.com\nالقارئ: إبراهيم الأنصاري\nhttps://islamhouse.com/ar/audios/2804198/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2804198.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "شروط الصلاة وأركانها وواجباتها، قراءة: إبراهيم الأنصاري",
@@ -45969,7 +45969,7 @@
   "reader": "فيصل بن مشعل بن سعود",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لـ«الأمان الثاني»، تأليف فيصل بن مشعل بن سعود.\nالمصدر: islamhouse.com\nالقارئ: فيصل بن مشعل بن سعود\nhttps://islamhouse.com/ar/audios/735971/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-735971.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الأمان الثاني [ الاستغفار ]",
@@ -45991,7 +45991,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«الوابل الصيب ورافع الكلم الطيب»، تأليف ابن القيم.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424846/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424846.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الوابل الصيب ورافع الكلم الطيب [ كتاب صوتي ] (1)",
@@ -46061,7 +46061,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لـ«الشمائل المحمدية».\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424462/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424462.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الشمائل المحمدية للإمام الترمذي [ كتاب صوتي ] (1)",
@@ -46123,7 +46123,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«الكبائر للشيخ محمد بن عبد الوهاب»، تأليف محمد بن عبد الوهاب.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424461/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424461.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "من (ترجمة الشيخ محمد بن عبد الوهاب) إلى (باب ذكر الكبر)",
@@ -46169,7 +46169,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«آداب المشي إلى الصلاة»، تأليف محمد بن عبد الوهاب.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424457/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424457.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "آداب المشي إلى الصلاة [ كتاب صوتي ]",
@@ -46191,7 +46191,7 @@
   "reader": "محمد بن صالح العثيمين",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«90 فتوى في أحكام الحيض والنفاس»، تأليف محمد بن صالح العثيمين.\nالمصدر: islamhouse.com\nالقارئ: محمد بن صالح العثيمين\nhttps://islamhouse.com/ar/audios/424453/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424453.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "90 فتوى في أحكام الحيض والنفاس (1)",
@@ -46237,7 +46237,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«لامية ابن تيمية في العقيدة»، تأليف ابن تيمية.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/327604/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-327604.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "لامية ابن تيمية في العقيدة [ بدر بن محمد التركي ]",
@@ -46291,7 +46291,7 @@
   "reader": "",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لـ«تحفة الأخيار ببيان جملة نافعة مما ورد في الكتاب والسنة من الأدعية والأذكار»، تأليف عبد العزيز بن باز.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/81802/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-81802.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تحفة الأخيار ببيان جملة نافعة مما ورد في الكتاب والسنة من الأدعية والأذكار",
@@ -46313,7 +46313,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«قراءة متن لمعة الاعتقاد الهادي إلى سبيل الرشاد»، تأليف ابن قدامة المقدسي.\nالمصدر: islamhouse.com\nالقارئ: سليمان بن محمد الشويهي\nhttps://islamhouse.com/ar/audios/4483/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4483.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة",
@@ -46399,7 +46399,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لـ«جامع الصحيحين»، تأليف أحمد السويلم.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/2836703/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2836703.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "أول كتاب الإيمان",
@@ -46469,7 +46469,7 @@
   "reader": "عمرو البساطي",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«طريق الهجرتين وباب السعادتين لابن القيم»، تأليف ابن القيم.\nالمصدر: islamhouse.com\nالقارئ: عمرو البساطي\nhttps://islamhouse.com/ar/audios/2831922/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2831922.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة الكتاب إلى فصل في تفسير الفقر ودرجاته",
@@ -46659,7 +46659,7 @@
   "reader": "عمرو البساطي",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«عدة الصابرين وذخيرة الشاكرين لابن القيم»، تأليف ابن القيم.\nالمصدر: islamhouse.com\nالقارئ: عمرو البساطي\nhttps://islamhouse.com/ar/audios/2831842/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2831842.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "أول الكتاب إلى الباب السادس في أقسامه بحسب اختلاف قوته وضعفه ومقاومته لجيش الهوى وعجزه عنه",
@@ -46729,7 +46729,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«كتاب القناعة لابن السني».\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/2829372/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2829372.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب القناعة لابن السني [ قراءة صوتية ]",
@@ -46751,7 +46751,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لـ«موطأ مالك»، تأليف مالك بن أنس.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/2805550/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2805550.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب وقوت الصلاة",
@@ -46821,7 +46821,7 @@
   "reader": "الدكتور : إبراهيم بن عبد",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لـ«صحيح السيرة النبوية»، تأليف إبراهيم محمد العلي.\nالمصدر: islamhouse.com\nالقارئ: الدكتور : إبراهيم بن عبد\nhttps://islamhouse.com/ar/audios/2805375/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2805375.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الباب الأول : أحداث ما قبل البعثة",
@@ -46899,7 +46899,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لـ«منظومة أبي إسحاق الإلبيري»، تأليف إبراهيم الأنصاري.\nالمصدر: islamhouse.com\nالقارئ: إبراهيم الأنصاري\nhttps://islamhouse.com/ar/audios/2804199/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2804199.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "منظومة أبي إسحاق الإلبيري، أداء: إبراهيم الأنصاري",
@@ -46921,7 +46921,7 @@
   "reader": "إبراهيم الأنصاري وناصر خلف العنزي وعلي بن حمود النجيدي",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لـ«عنوان الحكم»، تأليف مشاري بن راشد العفاسي.\nالمصدر: islamhouse.com\nالقارئ: إبراهيم الأنصاري وناصر خلف العنزي وعلي بن حمود النجيدي\nhttps://islamhouse.com/ar/audios/2803635/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-2803635.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "عنوان الحكم، قراءة: مشاري راشد",
@@ -46975,7 +46975,7 @@
   "reader": "سعد بن محمد بن سعد المهنا",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«ثلاثون خطوة لوقف مميز»، تأليف سعد بن محمد بن سعد المهنا.\nالمصدر: islamhouse.com\nالقارئ: سعد بن محمد بن سعد المهنا\nhttps://islamhouse.com/ar/audios/727717/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-727717.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "ثلاثون خطوة لوقف مميز [ كتاب صوتي ]",
@@ -46997,7 +46997,7 @@
   "reader": "",
   "category": "الحديث النبوي › الصحاح والسنن",
   "description": "قراءة صوتية لـ«قراءة كتاب اللؤلؤ والمرجان فيما اتفق عليه الشيخان».\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/471704/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-471704.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "من كتاب: الإيمان، إلى باب: بدء الوحي",
@@ -47067,7 +47067,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لـ«المعاني الحسان وفصيحة التحديث»، تأليف صالح بن عبد الله بن حمد العصيمي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/468533/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-468533.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المعاني الحسان وفصيحة التحديث [ صلة المهمات 1435هـ ]",
@@ -47089,7 +47089,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«جامع العلوم والحكم»، تأليف ابن رجب الحنبلي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/426130/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-426130.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الحديث الأول: إنما الأعمال بالنيات",
@@ -47503,7 +47503,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لـ«ديوان الإمام الشافعي»، تأليف محمد بن إدريس الشافعي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/426102/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-426102.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة الديوان: سيرة الإمام الشافعي وشاعريته",
@@ -47565,7 +47565,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التفسير",
   "description": "قراءة صوتية لـ«تفسير ابن كثير»، تأليف ابن كثير.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425201/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425201.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "[ تفسير ابن كثير ] [ كتاب صوتي ] [ سورة الفاتحة ] [ المقطع الأول ]",
@@ -47635,7 +47635,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لـ«تطهير الجنان والأركان عن درن الشرك والكفران»، تأليف أحمد بن حجر آل بوطامي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425145/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425145.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تطهير الجنان والأركان عن درن الشرك والكفران [ كتاب صوتي ] [1]",
@@ -47697,7 +47697,7 @@
   "reader": "",
   "category": "الحديث النبوي › علوم الحديث ومصطلحه",
   "description": "قراءة صوتية لـ«تيسير مصطلح الحديث»، تأليف محمود الطحان.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425139/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425139.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تيسير مصطلح الحديث [ كتاب صوتي ] [1]",
@@ -47767,7 +47767,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«الإرشاد في توضيح مسائل الزاد»، تأليف صالح بن إبراهيم البليهي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425137/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425137.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "كتاب الطهارة - المسح على الخفين",
@@ -47821,7 +47821,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › النحو والصرف",
   "description": "قراءة صوتية لـ«شذا العرف في فن الصرف»، تأليف أحمد بن محمد الحملاوي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425135/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425135.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "شذا العرف في فن الصرف [ كتاب صوتي ] [1]",
@@ -47891,7 +47891,7 @@
   "reader": "",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«المغني»، تأليف ابن قدامة المقدسي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425099/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425099.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المغني لابن قدامة [ كتاب صوتي ] [1]",
@@ -47961,7 +47961,7 @@
   "reader": "",
   "category": "متفرقات",
   "description": "قراءة صوتية لـ«موارد الظمآن لدروس الزمان»، تأليف عبد العزيز بن محمد السلمان.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425098/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425098.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "موارد الظمآن لدروس الزمان [الجزء الأول] [01]",
@@ -48031,7 +48031,7 @@
   "reader": "خالد بن عبد الرحمن الجريسي",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«الفتاوى الشرعية في المسائل العصرية من فتاوى علماء البلد الحرام»، تأليف خالد بن عبد الرحمن الجريسي.\nالمصدر: islamhouse.com\nالقارئ: خالد بن عبد الرحمن الجريسي\nhttps://islamhouse.com/ar/audios/425080/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425080.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الجزء الأول",
@@ -48101,7 +48101,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«جامع بيان العلم وفضله»، تأليف أبو عمر يوسف بن عبد البر النمري القرطبي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/425054/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-425054.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة - باب قوله صلى الله عليه وسلم طلب العلم فريضة على كل مسلم",
@@ -48171,7 +48171,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«العواصم من القواصم»، تأليف أبو بكر بن العربي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424859/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424859.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العواصم من القواصم [ كتاب صوتي ] (1)",
@@ -48241,7 +48241,7 @@
   "reader": "محمد بن إبراهيم الحمد",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«عقوق الوالدين: أسبابه - مظاهره - سبل العلاج»، تأليف محمد بن إبراهيم الحمد.\nالمصدر: islamhouse.com\nالقارئ: محمد بن إبراهيم الحمد\nhttps://islamhouse.com/ar/audios/424469/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424469.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "عقوق الوالدين: أسبابه - مظاهره - سبل العلاج [ كتاب صوتي ] (1)",
@@ -48271,7 +48271,7 @@
   "reader": "بكر بن عبد الله أبو زيد",
   "category": "متفرقات",
   "description": "قراءة صوتية لـ«تغريب الألقاب العلمية»، تأليف بكر بن عبد الله أبو زيد.\nالمصدر: islamhouse.com\nالقارئ: بكر بن عبد الله أبو زيد\nhttps://islamhouse.com/ar/audios/424468/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424468.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تغريب الألقاب العلمية [ كتاب صوتي ]",
@@ -48293,7 +48293,7 @@
   "reader": "",
   "category": "المواعظ والتزكية والرقائق",
   "description": "قراءة صوتية لـ«فضل علم السلف على علم الخلف»، تأليف ابن رجب الحنبلي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/424445/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-424445.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "فضل علم السلف على علم الخلف [ كتاب صوتي ]",
@@ -48315,7 +48315,7 @@
   "reader": "سمير البشيري وإياد موسى",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لـ«قراءة موطأة الفصيح»، تأليف سعد الغامدي.\nالمصدر: islamhouse.com\nالقارئ: سمير البشيري وإياد موسى\nhttps://islamhouse.com/ar/audios/335488/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-335488.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة المحقق",
@@ -48385,7 +48385,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لـ«قراءة الدعاء ويليه العلاج بالرقى من الكتاب والسنة»، تأليف سعيد بن علي بن وهف القحطاني.\nالمصدر: islamhouse.com\nالقارئ: سليمان بن محمد الشويهي\nhttps://islamhouse.com/ar/audios/325925/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-325925.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الشريط الأول - الجزء الأول",
@@ -48431,7 +48431,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "الحديث النبوي › علوم الحديث ومصطلحه",
   "description": "قراءة صوتية لـ«المنظومة البيقونية»، تأليف سليمان بن محمد الشويهي.\nالمصدر: islamhouse.com\nالقارئ: إبراهيم الأنصاري\nhttps://islamhouse.com/ar/audios/325909/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-325909.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "البيقونية ، أداء: إبراهيم الأنصاري",
@@ -48461,7 +48461,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "منظومة سلم الوصول للحافظ حكمي، قراءة سليمان بن محمد الشويهي",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-324739.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة",
@@ -48531,7 +48531,7 @@
   "reader": "ياسر سلامة",
   "category": "الفقه وأصوله › أصول الفقه",
   "description": "قراءة صوتية لـ«قراءة متن سلم الوصول إلى مباحث علم الأصول»، تأليف ياسر سلامة.\nالمصدر: islamhouse.com\nالقارئ: ياسر سلامة\nhttps://islamhouse.com/ar/audios/324738/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-324738.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "توحيد الله واتِّباع الرَّسُول صلى الله عليه وسلّم",
@@ -48601,7 +48601,7 @@
   "reader": "بكر بن عبد الله أبو زيد",
   "category": "متفرقات",
   "description": "قراءة صوتية لـ«أدب الهاتف»، تأليف بكر بن عبد الله أبو زيد.\nالمصدر: islamhouse.com\nالقارئ: بكر بن عبد الله أبو زيد\nhttps://islamhouse.com/ar/audios/324419/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-324419.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة",
@@ -48671,7 +48671,7 @@
   "reader": "",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«منظومة المقاصد السنية للرسالة التدمرية»، تأليف سليمان بن محمد الشويهي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/322445/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-322445.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة",
@@ -48741,7 +48741,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › النحو والصرف",
   "description": "قراءة صوتية لـ«قراءة نظم الآجرومية لعبيد ربه الشنقيطي»، تأليف ياسر عجيل النشمي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/322416/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-322416.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقدمة",
@@ -48811,7 +48811,7 @@
   "reader": "محمد بن جميل زينو",
   "category": "متفرقات",
   "description": "قراءة صوتية لـ«معجزة الإسراء والمعراج»، تأليف محمد بن جميل زينو.\nالمصدر: islamhouse.com\nالقارئ: محمد بن جميل زينو\nhttps://islamhouse.com/ar/audios/314663/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-314663.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "معجزة الإسراء والمعراج [ قراءة صوتية ]",
@@ -48833,7 +48833,7 @@
   "reader": "إبراهيم السمنودي",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لـ«قراءة متن بهجة اللحاظ بما لحفص من روضة الحفاظ»، تأليف مشاري بن راشد العفاسي.\nالمصدر: islamhouse.com\nالقارئ: إبراهيم السمنودي\nhttps://islamhouse.com/ar/audios/307967/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-307967.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "بهجة اللحاظ بما لحفص من روضة الحفاظ [ قراءة صوتية ]",
@@ -48855,7 +48855,7 @@
   "reader": "سمير البشيري وأبو عبد الملك محسن الدوسري",
   "category": "لغة عربية وأدب › الشعر",
   "description": "قراءة صوتية لـ«أرجوزة الآداب»، تأليف سعد الغامدي.\nالمصدر: islamhouse.com\nالقارئ: سمير البشيري وأبو عبد الملك محسن الدوسري\nhttps://islamhouse.com/ar/audios/303693/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-303693.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "مقدمة الإصدار",
@@ -48925,7 +48925,7 @@
   "reader": "",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لـ«السلسبيل الشافي في علم التجويد»، تأليف ياسر سلامة.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/117123/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-117123.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "السلسبيل الشافي في علم التجويد",
@@ -48947,7 +48947,7 @@
   "reader": "ياسر سلامة وعبد العزيز ندا وعبد العزيز بن سعود العويد",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«القصيدة الميمية لابن القيم»، تأليف ابن القيم.\nالمصدر: islamhouse.com\nالقارئ: ياسر سلامة وعبد العزيز ندا وعبد العزيز بن سعود العويد\nhttps://islamhouse.com/ar/audios/115305/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-115305.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "القصيدة الميمية - أداء عبد العزيز العويد [Mp3 64 Kb]",
@@ -48985,7 +48985,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › النحو والصرف",
   "description": "قراءة صوتية لـ«المقدمة الآجرومية».\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/83132/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-83132.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقدمة الآجرومية، قراءة: إبراهيم الأنصاري",
@@ -49023,7 +49023,7 @@
   "reader": "",
   "category": "السيرة النبوية والخلفاء › كتب السيرة",
   "description": "قراءة صوتية لـ«قراءة متن الدرة المضيئة في السيرة النبوية»، تأليف عبد الغني المقدسي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/80473/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-80473.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الدرة المضيئة في السيرة النبوية [ قراءة صوتية ]",
@@ -49045,7 +49045,7 @@
   "reader": "",
   "category": "لغة عربية وأدب › النحو والصرف",
   "description": "قراءة صوتية لـ«قراءة متن الدرة البهية في نظم الآجرومية»، تأليف عبد الرحمن الحمين.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/4540/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4540.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الدرة البهية في نظم الآجرومية",
@@ -49067,7 +49067,7 @@
   "reader": "فارس عباد",
   "category": "أدعية وأذكار وفضائل الأعمال",
   "description": "قراءة صوتية لـ«أذكار طرفي النهار»، تأليف بكر بن عبد الله أبو زيد.\nالمصدر: islamhouse.com\nالقارئ: فارس عباد\nhttps://islamhouse.com/ar/audios/4470/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4470.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "أذكار طرفي النهار [ قراءة صوتية ]",
@@ -49089,7 +49089,7 @@
   "reader": "علي بن محمد السخاوي",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لـ«هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب»، تأليف سعد الغامدي.\nالمصدر: islamhouse.com\nالقارئ: علي بن محمد السخاوي\nhttps://islamhouse.com/ar/audios/4457/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4457.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "هداية المرتاب : أداء الشيخ سعد الغامدي",
@@ -49111,7 +49111,7 @@
   "reader": "إبراهيم السمنودي",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لـ«قراءة متن التحفة السمنودية في تجويد الكلمات القرءانية»، تأليف مشاري بن راشد العفاسي.\nالمصدر: islamhouse.com\nالقارئ: إبراهيم السمنودي\nhttps://islamhouse.com/ar/audios/4451/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4451.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقدمة",
@@ -49181,7 +49181,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "التفسير وعلوم القرآن › التجويد",
   "description": "قراءة صوتية لـ«قراءة تحفة الأطفال»، تأليف سليمان الجمزوري.\nالمصدر: islamhouse.com\nالقارئ: إبراهيم الأنصاري\nhttps://islamhouse.com/ar/audios/4439/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4439.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "تحفة الأطفال، أداء: إبراهيم الأنصاري",
@@ -49203,7 +49203,7 @@
   "reader": "",
   "category": "الحديث النبوي › علوم الحديث ومصطلحه",
   "description": "قراءة صوتية لـ«قراءة متن نخبة الفكر في مصطلح أهل الأثر»، تأليف ابن حجر العسقلاني.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/4438/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4438.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نخبة الفكر في مصطلح أهل الأثر [ قراءة صوتية ]",
@@ -49225,7 +49225,7 @@
   "reader": "عبد الملك الجويني وإبراهيم الأنصاري",
   "category": "الفقه وأصوله › أصول الفقه",
   "description": "قراءة صوتية لـ«قراءة متن الورقات في أصول الفقه»، تأليف سليمان بن محمد الشويهي.\nالمصدر: islamhouse.com\nالقارئ: عبد الملك الجويني وإبراهيم الأنصاري\nhttps://islamhouse.com/ar/audios/4433/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-4433.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "الورقات ، قراءة: إبراهيم الأنصاري",
@@ -49263,7 +49263,7 @@
   "reader": "تركي بن إبراهيم الخنيزان",
   "category": "الفقه وأصوله › فقه عام",
   "description": "قراءة صوتية لـ«عطر المجالس»، تأليف تركي بن إبراهيم الخنيزان.\nالمصدر: islamhouse.com\nالقارئ: تركي بن إبراهيم الخنيزان\nhttps://islamhouse.com/ar/audios/2830568/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-ih-atr-almajalis.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "1: مقدمة الكتاب",
@@ -50145,7 +50145,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«العقيدة الطحاوية»، تأليف أبو جعفر الطحاوي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/120382/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-matn-al-tahawiyya.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العقيدة الطحاوية (كاملة)",
@@ -50165,7 +50165,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "العقيدة الإسلامية › أصول السنة والاعتقاد",
   "description": "قراءة صوتية لـ«العقيدة الواسطية»، تأليف ابن تيمية.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/92369/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-al-aqida-al-wasitiyya.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "العقيدة الواسطية (كاملة)",
@@ -50185,7 +50185,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لـ«القواعد الأربع»، تأليف محمد بن عبد الوهاب.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/83133/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-al-qawaid-al-arbaa.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "القواعد الأربع (كاملة)",
@@ -50205,7 +50205,7 @@
   "reader": "إبراهيم الأنصاري",
   "category": "العقيدة الإسلامية › التوحيد وشروحه",
   "description": "قراءة صوتية لـ«نواقض الإسلام»، تأليف محمد بن عبد الوهاب.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/325911/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-nawaqid-al-islam.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "نواقض الإسلام (كاملة)",
@@ -50225,7 +50225,7 @@
   "reader": "عبد الرشيد صوفي",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لـ«متن الشاطبية (حرز الأماني ووجه التهاني في القراءات السبع)»، تأليف القاسم بن فيره الشاطبي.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/321504/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-matn-al-shatibiyya.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقدمة",
@@ -50853,7 +50853,7 @@
   "reader": "ياسر بن إبراهيم المزروعي",
   "category": "التفسير وعلوم القرآن › علوم القرآن",
   "description": "قراءة صوتية لـ«طيبة النشر في القراءات العشر»، تأليف ابن الجزري.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/289561/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-taybat-al-nashr.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "المقدمة",
@@ -51105,7 +51105,7 @@
   "reader": "سليمان بن محمد الشويهي",
   "category": "الحديث النبوي › أحاديث الأحكام",
   "description": "قراءة صوتية لـ«بلوغ المرام من أدلة الأحكام»، تأليف ابن حجر العسقلاني.\nالمصدر: islamhouse.com\nhttps://islamhouse.com/ar/audios/471703/",
-  "coverUrl": "https://raw.githubusercontent.com/modayports2016-hue/maktabatuna-releases/main/covers/cover-bulugh-al-maram.jpg",
+  "coverUrl": "",
   "chapters": [
    {
     "title": "من أول الكتاب إلى كتاب الصلاة: باب المساجد",
