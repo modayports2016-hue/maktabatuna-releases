@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 159,
- "versionName": "0.11.88-test",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.88/maktabatuna-0.11.88-test.apk",
- "sha256": "0f873bab576998db40e759f231f98880338ea29ffe6dfb4f7c3b792b03fcd028",
- "notes": "ما الجديد في 0.11.88:\n• تاب «التنزيلات» مبقاش يعلّق: التطبيق بقى يقرأ حالة التنزيلات كلها مرة واحدة بدل ما يسأل عن كل فصل لوحده.\n• حالة الملفات بتتراجع في الخلفية، فلو ملف اتشال من بره التطبيق الاختيار بيتصلّح لوحده.\n• زر المظهر في المشغّل بقى يقلّب نهاري/ليلي على طول من غير قائمة."
+ "versionCode": 160,
+ "versionName": "0.11.89-test",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.89/maktabatuna-0.11.89-test.apk",
+ "sha256": "a311188d85dae37b31450ced9332ddce0301a8f2d2267a2e370999d8aa9a1593",
+ "notes": "ما الجديد في 0.11.89:\n• كارت واحد لكل الكتب في المشغّل: نفس الحجم ونفس الترتيب — الغلاف، الاسم، القارئ، التصنيف، ونبذة بـ«اقرأ المزيد» و«إخفاء».\n• علامة التعديل ✎ بقت جنب اسم الكتاب على طول.\n• كروت «كتب مشابهة» بقت تعرض أيقونة باسم الكتاب بدل مستطيل فاضي."
 }
