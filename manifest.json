@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 178,
- "versionName": "0.11.107",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.107/maktabatuna-0.11.107.apk",
- "sha256": "acaa80921bd382d5b24a0a3f8688a86a9a5509aabcf751337a40b221750c21ab",
- "notes": "ما الجديد في 0.11.107:\n\n- إصلاح رفض التثبيت: الملف اتبنى تاني بنفس بنية النسخة اللي كانت بتتركب (المشكلة كانت إن ملف resources.arsc جوه الحزمة كان مضغوط، وأندرويد بيرفض كده).\n- وكل اللي في 0.11.106 موجود: رجوع كل الكتب بفصولها، تصنيفات المكتبة الحقيقية بدون تصنيفات فاضية، ثبات المظهر والأغلفة، وأزرار المشغل في سطر واحد."
+ "versionCode": 179,
+ "versionName": "0.11.108",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.108/maktabatuna-0.11.108.apk",
+ "sha256": "07948e2d6736c2034217d4629a80c1b7729d5cb0058ec4e71dd6289ded157b19",
+ "notes": "ما الجديد في 0.11.108:\n\n- أزرار المشغل: الأيقونات والنصوص ظاهرة بدل أزرار فاضية.\n- أيقونات الشريط السفلي اتظبطت.\n- رفوف الكتب في الواجهة الرئيسية نص بس (العنوان والمؤلف) بدون أغلفة ولا صور.\n- رجع عداد عدد الكتب في الواجهة الرئيسية زي الأول.\n- نفس بنية 0.11.107 بالظبط: resources.arsc و .so غير مضغوطين، zipalign، وتوقيع v1+v2+v3."
 }
