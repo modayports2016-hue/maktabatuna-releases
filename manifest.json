@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 179,
- "versionName": "0.11.108",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.108/maktabatuna-0.11.108.apk",
- "sha256": "07948e2d6736c2034217d4629a80c1b7729d5cb0058ec4e71dd6289ded157b19",
- "notes": "ما الجديد في 0.11.108:\n\n- أزرار المشغل: الأيقونات والنصوص ظاهرة بدل أزرار فاضية.\n- أيقونات الشريط السفلي اتظبطت.\n- رفوف الكتب في الواجهة الرئيسية نص بس (العنوان والمؤلف) بدون أغلفة ولا صور.\n- رجع عداد عدد الكتب في الواجهة الرئيسية زي الأول.\n- نفس بنية 0.11.107 بالظبط: resources.arsc و .so غير مضغوطين، zipalign، وتوقيع v1+v2+v3."
+ "versionCode": 180,
+ "versionName": "0.11.109",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.109/maktabatuna-0.11.109.apk",
+ "sha256": "d2b16694c1bead08c635f84eed5a15a2568922cca4b63a69a57093d40c9c1a98",
+ "notes": "ما الجديد في 0.11.109:\n\n- شريط عدد الكتب بقى جزء من الصفحة تحت مربع البحث وفوق «من أعمالنا»، ومش عايم فوق المحتوى.\n- الشريط مش بيظهر خالص في شاشة المشغل.\n- نفس بنية 0.11.107/108: resources.arsc و .so غير مضغوطين، zipalign، وتوقيع v1+v2+v3."
 }
