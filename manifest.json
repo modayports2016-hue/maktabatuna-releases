@@ -1,8 +1,8 @@
 {
  "app": "com.mahmoud.library",
- "versionCode": 177,
- "versionName": "0.11.106",
- "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.106/maktabatuna-0.11.106.apk",
- "sha256": "aebaa2049742a76390abb99f6d14594dff7f5f6484ac1c872b3b47d67a129ea3",
- "notes": "ما الجديد في 0.11.106:\n\n- رجع كل الكتب اللي كانت مختفية، وكل كتاب بقى بفصوله كاملة.\n- التصنيفات بقت من كتالوج المكتبة الحقيقي، واختفت التصنيفات الفاضية اللي عددها صفر.\n- المظهر بيفضل على اختيارك، والأغلفة بمقاس ثابت، وأزرار المشغل في سطر واحد."
+ "versionCode": 178,
+ "versionName": "0.11.107",
+ "apkUrl": "https://github.com/modayports2016-hue/maktabatuna-releases/releases/download/v0.11.107/maktabatuna-0.11.107.apk",
+ "sha256": "acaa80921bd382d5b24a0a3f8688a86a9a5509aabcf751337a40b221750c21ab",
+ "notes": "ما الجديد في 0.11.107:\n\n- إصلاح رفض التثبيت: الملف اتبنى تاني بنفس بنية النسخة اللي كانت بتتركب (المشكلة كانت إن ملف resources.arsc جوه الحزمة كان مضغوط، وأندرويد بيرفض كده).\n- وكل اللي في 0.11.106 موجود: رجوع كل الكتب بفصولها، تصنيفات المكتبة الحقيقية بدون تصنيفات فاضية، ثبات المظهر والأغلفة، وأزرار المشغل في سطر واحد."
 }
